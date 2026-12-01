@@ -34,7 +34,7 @@ export const Navbar: React.FC = () => {
           onClick={() => setActivePage('dashboard')}
           className="flex items-center gap-3 cursor-pointer group"
         >
-          <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-600 via-indigo-600 to-violet-600 flex items-center justify-center text-white shadow-md shadow-blue-500/20 group-hover:scale-105 transition-transform">
+          <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-700 via-blue-600 to-sky-500 flex items-center justify-center text-white shadow-md shadow-blue-500/10 group-hover:scale-105 transition-transform">
             <span className="font-mono font-black text-lg">K&M</span>
           </div>
           <div>
@@ -60,7 +60,7 @@ export const Navbar: React.FC = () => {
           </span>
           <div className="w-24 h-2 bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden">
             <div
-              className="h-full bg-gradient-to-r from-blue-500 to-indigo-600 rounded-full transition-all duration-500"
+              className="h-full bg-gradient-to-r from-blue-600 to-sky-500 rounded-full transition-all duration-500"
               style={{ width: `${overallCompletionPercentage}%` }}
             />
           </div>

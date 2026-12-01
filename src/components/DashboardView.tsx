@@ -188,9 +188,9 @@ export const DashboardView: React.FC = () => {
             <span className="text-xs font-bold text-slate-400 uppercase tracking-wider">
               অর্জন ও জ্ঞান স্কোর (XP)
             </span>
-            <Award className="w-4 h-4 text-purple-500" />
+            <Award className="w-4 h-4 text-blue-500" />
           </div>
-          <div className="text-3xl font-black font-mono text-purple-600 dark:text-purple-400">
+          <div className="text-3xl font-black font-mono text-blue-600 dark:text-blue-400">
             {studentData.xp} XP
           </div>
           <div className="text-xs text-slate-500 mt-1">
@@ -201,7 +201,7 @@ export const DashboardView: React.FC = () => {
 
       {/* 16. Recommended Next Action Widget */}
       {nextIncompleteTopic && (
-        <div className="bg-gradient-to-r from-blue-600 via-indigo-600 to-violet-600 text-white rounded-3xl p-6 shadow-md shadow-blue-500/10 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+        <div className="bg-gradient-to-r from-blue-700 via-blue-600 to-sky-500 text-white rounded-3xl p-6 shadow-md shadow-blue-500/10 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="space-y-1">
             <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-bold bg-white/20 backdrop-blur-sm">
               <Sparkles className="w-3.5 h-3.5" />
