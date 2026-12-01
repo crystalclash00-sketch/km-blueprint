@@ -59,7 +59,7 @@ export const buildCurriculumFromCatalog = (savedSubjects: Subject[] = []): Subje
         englishTitle: info.englishTitle,
         curriculumSection: banglaSection(item.paperNumber, info.chapterNumber),
         difficulty: savedChapter?.difficulty ?? (info.importance === 'Most Important (3-Star)' ? 'Hard' : 'Medium'),
-        importance: info.importance,
+        importance: info.importance === 'High Priority' ? 'Important' : info.importance,
         totalTopics: topics.length,
         topics,
         status: savedChapter?.status ?? 'not_started',
