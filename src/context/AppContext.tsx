@@ -179,6 +179,7 @@ const AppContext = createContext<AppContextType | undefined>(undefined);
 export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => {
   // 1. Accounts, Authentication & Registration Mode
   const [isAuthenticated, setIsAuthenticated] = useState<boolean>(() => {
+    // Keep this device signed in across refreshes and browser restarts. Logout explicitly clears it.
     return localStorage.getItem('km_authenticated') === 'true';
   });
   const [accounts, setAccounts] = useState<UserAccount[]>(() => loadAllAccounts());

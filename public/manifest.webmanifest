@@ -1,0 +1,24 @@
+{
+  "id": "/",
+  "name": "K&M Blueprint — HSC Learning Platform",
+  "short_name": "K&M Blueprint",
+  "description": "Bangladesh HSC Science learning platform",
+  "lang": "bn",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f7f9fa",
+  "theme_color": "#2563eb",
+  "categories": [
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "/icons/km-blueprint.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
