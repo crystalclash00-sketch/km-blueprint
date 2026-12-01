@@ -45,6 +45,7 @@ export interface TopicItem {
 }
 
 export interface Chapter {
+  curriculumSection?: string;
   id: string;
   chapterNumber: number;
   title: string;
