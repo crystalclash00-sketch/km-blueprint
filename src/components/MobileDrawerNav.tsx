@@ -97,7 +97,7 @@ export const MobileDrawerNav: React.FC = () => {
   };
 
   return (
-    <div className="fixed inset-0 z-50 md:hidden flex justify-end animate-fade-in">
+    <div className="fixed inset-0 z-50 lg:hidden flex justify-end animate-fade-in">
       {/* Backdrop */}
       <div
         onClick={() => setIsMobileNavOpen(false)}
