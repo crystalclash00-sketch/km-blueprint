@@ -30,6 +30,7 @@ import {
   CountdownTime
 } from '../services/hscDateMonitor';
 import { kmQuestionsList } from '../data/kmQuestionBank';
+import { banglaNabyaLekhokMCQs } from '../data/banglaNabyaLekhokMCQs';
 import { generateBlueprintResearch } from '../services/aiResearchService';
 import { supabase, isSupabaseConfigured } from '../lib/supabase';
 
@@ -681,7 +682,7 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
         invitations,
         generateNewInviteCode,
         curriculum: globalData.curriculum,
-        questionBank: kmQuestionsList,
+        questionBank: [...kmQuestionsList, ...banglaNabyaLekhokMCQs],
         researchItems: globalData.researchItems,
         hscConfig,
         hscCountdown,
