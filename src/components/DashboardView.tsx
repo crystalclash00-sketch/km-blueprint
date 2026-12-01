@@ -248,7 +248,7 @@ export const DashboardView: React.FC = () => {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-            {curriculum.slice(0, 6).map(sub => {
+            {curriculum.map(sub => {
               let subTotal = 0;
               let subCompleted = 0;
               for (const p of sub.papers) {
@@ -285,7 +285,15 @@ export const DashboardView: React.FC = () => {
                     <div className="h-full bg-blue-600 rounded-full" style={{ width: `${pct}%` }} />
                   </div>
                   <div className="text-[10px] text-slate-400 mt-2">
-                    {subCompleted} সম্পন্ন / {subTotal - subCompleted} বাকি
+                    {sub.papers.length} পত্র • {sub.papers.reduce((sum, paper) => sum + paper.chapters.length, 0)} অধ্যায় • {subCompleted} টপিক সম্পন্ন
+                  </div>
+                  <div className="mt-3 pt-3 border-t border-slate-200/70 dark:border-slate-700/70 grid grid-cols-1 gap-1.5">
+                    {sub.papers.map(paper => (
+                      <div key={paper.id} className="flex items-center justify-between gap-2 text-[10px] text-slate-500 dark:text-slate-400">
+                        <span className="truncate">{paper.paperNumber === 1 ? '১ম পত্র' : '২য় পত্র'}</span>
+                        <span className="shrink-0">{paper.chapters.length} অধ্যায়</span>
+                      </div>
+                    ))}
                   </div>
                 </div>
               );

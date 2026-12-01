@@ -11,6 +11,7 @@ import {
   HscExamConfig
 } from '../types';
 import { kmDefaultSubjects } from '../data/kmCurriculum';
+import { buildCurriculumFromCatalog } from '../data/buildCurriculum';
 import { loadHscExamConfig, saveHscExamConfig } from './hscDateMonitor';
 import { supabase, isSupabaseConfigured } from '../lib/supabase';
 
@@ -188,14 +189,19 @@ export const saveStudentData = async (data: StudentPrivateData, email?: string):
 
 // Load Global KM Data
 export const loadGlobalData = (): GlobalKmData => {
-  let curriculum = kmDefaultSubjects;
+  let curriculum = buildCurriculumFromCatalog(kmDefaultSubjects);
   let researchItems: BlueprintResearchItem[] = [];
   let hscConfig = loadHscExamConfig();
   let apiKeys = {};
 
   try {
     const curRaw = localStorage.getItem('km_global_curriculum');
-    if (curRaw) curriculum = JSON.parse(curRaw);
+    if (curRaw) {
+      const savedCurriculum = JSON.parse(curRaw) as Subject[];
+      curriculum = buildCurriculumFromCatalog(savedCurriculum);
+      // Persist the migrated catalogue so every page reads the same complete curriculum.
+      localStorage.setItem('km_global_curriculum', JSON.stringify(curriculum));
+    }
 
     const resRaw = localStorage.getItem('km_global_research');
     if (resRaw) {

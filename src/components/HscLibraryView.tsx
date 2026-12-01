@@ -124,9 +124,9 @@ export const HscLibraryView: React.FC = () => {
           <div className="space-y-1">
             <div className="flex items-center gap-2">
               <span className="text-xs font-bold px-2 py-0.5 rounded-full bg-white/20">
-                সাহিত্যপাঠ সম্পূর্ণ সিলেবাস
+                সাহিত্যপাঠ ও সহপাঠ — প্রাথমিক তালিকা
               </span>
-              <span className="text-xs font-mono">১২ গদ্য + ১২ পদ্য (মোট ২৪টি অধ্যায়)</span>
+              <span className="text-xs font-mono">১২ গদ্য + ১২ পদ্য + ১ উপন্যাস + ১ নাটক (মোট ২৬টি পাঠ্যবস্তু)</span>
             </div>
             <p className="text-xs text-emerald-100 max-w-xl">
               বঙ্কিমচন্দ্র, রবীন্দ্রনাথ, কাজী নজরুল ইসলাম, মানিক বন্দ্যোপাধ্যায় সহ সকল সাহিত্যিকের পূর্ণাঙ্গ পাঠ, মূলভাব, গুরুত্বপূর্ণ পঙক্তি ও পরীক্ষার ফোকাস।
@@ -161,6 +161,7 @@ export const HscLibraryView: React.FC = () => {
                     <span className="text-[11px] font-bold px-2 py-0.5 rounded-md bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300 font-mono">
                       অধ্যায় {chapter.chapterNumber}
                     </span>
+                    {chapter.curriculumSection && <span className="text-[11px] font-semibold px-2 py-0.5 rounded-md bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300">{chapter.curriculumSection}</span>}
                     <span className="text-[11px] font-semibold px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">
                       {chapter.importance}
                     </span>
