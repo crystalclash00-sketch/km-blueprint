@@ -45,9 +45,11 @@ export const buildCurriculumFromCatalog = (savedSubjects: Subject[] = []): Subje
     const savedPaper = savedSubject?.papers.find(paper => paper.paperNumber === item.paperNumber);
     const chapters: Chapter[] = item.officialChapters.map(info => {
       const id = `${item.subjectId}-${item.paperNumber}-${info.chapterNumber}`;
-      const savedChapter = savedPaper?.chapters.find(chapter =>
-        chapter.id === id || chapter.chapterNumber === info.chapterNumber
-      );
+      const savedCandidate = savedPaper?.chapters.find(chapter => chapter.id === id);
+      const normalizeTitle = (value: string) => value.toLocaleLowerCase().replace(/[–—-]/g, ' ').replace(/\s+/g, ' ').trim();
+      const savedChapter = savedCandidate && normalizeTitle(savedCandidate.title) === normalizeTitle(info.title)
+        ? savedCandidate
+        : undefined;
       const topics = makeTopics(id, info.coreConcepts, savedChapter?.topics);
       return {
         ...(savedChapter ?? {}),
