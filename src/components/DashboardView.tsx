@@ -104,17 +104,17 @@ export const DashboardView: React.FC = () => {
         </div>
 
         {/* 6. Submit My Study Action Button & Quick Exam */}
-        <div className="flex items-center gap-2.5">
+        <div className="flex w-full sm:w-auto flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
           <button
             onClick={() => setIsSubmitStudyModalOpen(true)}
-            className="px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-bold bg-blue-600 text-white hover:bg-blue-700 shadow-md shadow-blue-500/20 flex items-center gap-2"
+            className="w-full sm:w-auto justify-center px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-bold bg-blue-600 text-white hover:bg-blue-700 shadow-md shadow-blue-500/20 flex items-center gap-2"
           >
             <CheckCircle className="w-4 h-4" />
             <span>আজকের পড়াশোনা জমা দিন</span>
           </button>
           <button
             onClick={handleQuickExam}
-            className="px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-bold bg-indigo-600 text-white hover:bg-indigo-700 shadow-md shadow-indigo-500/20 flex items-center gap-2"
+            className="w-full sm:w-auto justify-center px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-bold bg-indigo-600 text-white hover:bg-indigo-700 shadow-md shadow-indigo-500/20 flex items-center gap-2"
           >
             <Layers className="w-4 h-4" />
             <span>২৫ MCQ পরীক্ষা দিন</span>
