@@ -17,15 +17,18 @@ export const McqExamCenterView: React.FC = () => {
   const {
     curriculum,
     questionBank,
+    selectedSubjectId: contextSubjectId,
+    selectedPaperNumber: contextPaperNumber,
+    selectedChapterId: contextChapterId,
     studentData,
     setActiveExamAttempt,
     setLastCompletedAttempt,
     setActivePage
   } = useApp();
 
-  const [selectedSubjectId, setSelectedSubjectId] = useState<string>('phy');
-  const [selectedPaperNumber, setSelectedPaperNumber] = useState<1 | 2>(1);
-  const [selectedChapterIds, setSelectedChapterIds] = useState<string[]>([]);
+  const [selectedSubjectId, setSelectedSubjectId] = useState<string>(contextSubjectId || 'phy');
+  const [selectedPaperNumber, setSelectedPaperNumber] = useState<1 | 2>(contextPaperNumber || 1);
+  const [selectedChapterIds, setSelectedChapterIds] = useState<string[]>(contextChapterId ? [contextChapterId] : []);
   const [customQuestionCount, setCustomQuestionCount] = useState<number>(25);
   const [customDurationMinutes, setCustomDurationMinutes] = useState<number>(25);
 
