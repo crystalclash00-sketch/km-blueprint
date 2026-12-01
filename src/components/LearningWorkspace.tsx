@@ -230,7 +230,8 @@ export const LearningWorkspace: React.FC = () => {
                     <p className="text-sm font-semibold text-slate-700 dark:text-slate-200">এই অধ্যায়ের নির্দিষ্ট ডায়াগ্রাম এখনো যুক্ত হয়নি</p>
                     <p className="text-xs text-slate-500 mt-1">এখানে শুধু এই বিষয় ও অধ্যায়ের সঙ্গে সম্পর্কিত চিত্র দেখানো হবে।</p>
                   </div>
-                )}              </div>
+                )}
+              </div>
             )}
 
             {activeTab === 'lesson' && (
