@@ -70,11 +70,11 @@ export const Navbar: React.FC = () => {
         </div>
 
         {/* Right Action Controls */}
-        <div className="flex items-center gap-2.5">
+        <div className="flex items-center gap-1.5 sm:gap-2.5">
           {/* Submit My Study Quick Action Button */}
           <button
             onClick={() => setIsSubmitStudyModalOpen(true)}
-            className="flex items-center gap-1.5 px-3 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-blue-600 text-white hover:bg-blue-700 active:scale-95 transition shadow-sm shadow-blue-500/20"
+            className="hidden sm:flex items-center gap-1.5 px-3 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-blue-600 text-white hover:bg-blue-700 active:scale-95 transition shadow-sm shadow-blue-500/20"
           >
             <PlusCircle className="w-4 h-4" />
             <span className="hidden sm:inline">আজকের পড়াশোনা জমা দিন</span>
@@ -85,7 +85,7 @@ export const Navbar: React.FC = () => {
           <button
             onClick={toggleDarkMode}
             aria-label="Toggle theme"
-            className="p-2 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition"
+            className="hidden sm:inline-flex p-2 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition"
           >
             {isDarkMode ? <Sun className="w-4 h-4 text-amber-400" /> : <Moon className="w-4 h-4 text-slate-600" />}
           </button>
@@ -93,7 +93,7 @@ export const Navbar: React.FC = () => {
           {/* Account Profile Switcher Pill */}
           <button
             onClick={() => setIsAccountModalOpen(true)}
-            className="flex items-center gap-2 pl-2 pr-3 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 transition group"
+            className="hidden sm:flex items-center gap-2 pl-2 pr-3 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 transition group"
           >
             <span className="text-lg leading-none">{currentUser.avatar}</span>
             <div className="text-left hidden sm:block max-w-[140px] md:max-w-[200px]">
@@ -110,7 +110,7 @@ export const Navbar: React.FC = () => {
           <button
             onClick={logout}
             title="লগআউট"
-            className="p-2 rounded-xl text-slate-500 hover:text-rose-600 dark:hover:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition flex items-center gap-1.5"
+            className="hidden sm:flex p-2 rounded-xl text-slate-500 hover:text-rose-600 dark:hover:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition items-center gap-1.5"
           >
             <LogOut className="w-4 h-4" />
             <span className="text-xs font-bold hidden xl:inline">লগআউট</span>

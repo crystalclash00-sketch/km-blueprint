@@ -82,7 +82,7 @@ export const DashboardView: React.FC = () => {
   const recentExam = studentData.examAttempts[0];
 
   return (
-    <div className="space-y-6 pb-12 animate-fade-in">
+    <div className="w-full min-w-0 max-w-full overflow-x-clip space-y-5 sm:space-y-6 pb-8 animate-fade-in">
       {/* 1. Permanent HSC Examination Countdown Banner */}
       <HscCountdownBanner />
 
@@ -247,7 +247,7 @@ export const DashboardView: React.FC = () => {
             </button>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div className="dashboard-subject-list grid grid-cols-1 md:grid-cols-2 gap-3.5">
             {curriculum.map(sub => {
               let subTotal = 0;
               let subCompleted = 0;
@@ -271,7 +271,7 @@ export const DashboardView: React.FC = () => {
                     setSelectedPaperNumber(1);
                     setActivePage('hsc_library');
                   }}
-                  className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/40 border border-slate-200/80 dark:border-slate-800 hover:border-blue-400 cursor-pointer transition"
+                  className="w-full min-w-0 p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/40 border border-slate-200/80 dark:border-slate-800 hover:border-blue-400 cursor-pointer transition"
                 >
                   <div className="flex items-center justify-between mb-2">
                     <span className="text-xs font-bold text-slate-800 dark:text-slate-200">

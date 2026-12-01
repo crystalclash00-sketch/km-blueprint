@@ -2,7 +2,6 @@ import React from 'react';
 import { AppProvider, useApp } from './context/AppContext';
 import { Navbar } from './components/Navbar';
 import { Sidebar } from './components/Sidebar';
-import { MobileBottomNav } from './components/MobileBottomNav';
 import { MobileDrawerNav } from './components/MobileDrawerNav';
 import { AccountSwitcherModal } from './components/AccountSwitcherModal';
 import { SubmitStudyModal } from './components/SubmitStudyModal';
@@ -313,7 +312,7 @@ const AppLayout: React.FC = () => {
       {/* Center Workspace with Right-Hand Desktop Sidebar */}
       <div className="flex-1 flex max-w-7xl w-full mx-auto">
         {/* Main Dynamic Page Pane */}
-        <main className="flex-1 min-w-0 p-4 sm:p-6 lg:p-8 pb-24 lg:pb-8">
+        <main className="flex-1 min-w-0 w-full overflow-x-clip p-3 sm:p-6 lg:p-8 pb-6 lg:pb-8">
           <MainContentRouter />
         </main>
 
@@ -321,8 +320,7 @@ const AppLayout: React.FC = () => {
         <Sidebar />
       </div>
 
-      {/* Mobile Navigation */}
-      <MobileBottomNav />
+      {/* Mobile navigation is consolidated in the top-right hamburger menu */}
       <MobileDrawerNav />
 
       {/* Global Modals */}
