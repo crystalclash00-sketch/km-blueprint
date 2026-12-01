@@ -253,6 +253,7 @@ export const QuestionBankView: React.FC = () => {
   const {
     curriculum,
     questionBank,
+    activePage,
     selectedSubjectId,
     setSelectedSubjectId,
     selectedPaperNumber,
@@ -264,7 +265,7 @@ export const QuestionBankView: React.FC = () => {
     studentData
   } = useApp();
 
-  const [activeTabMode, setActiveTabMode] = useState<'mcq' | 'cq'>('mcq');
+  const [activeTabMode, setActiveTabMode] = useState<'mcq' | 'cq'>(activePage === 'cq_practice' ? 'cq' : 'mcq');
   const [filterSource, setFilterSource] = useState<'all' | 'board' | 'varsity' | 'km'>('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [expandedSolutions, setExpandedSolutions] = useState<Record<string, boolean>>({});
