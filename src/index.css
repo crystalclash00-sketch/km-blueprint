@@ -87,3 +87,20 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* Responsive layout guardrails shared by phones, tablets and desktops */
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body, #root { width: 100%; max-width: 100%; }
+body { overflow-x: hidden; }
+img, video, canvas, svg { max-width: 100%; }
+
+@media (max-width: 639px) {
+  main { min-width: 0; }
+  button, a { touch-action: manipulation; }
+}
+
+@media (max-width: 1023px) {
+  main { width: 100%; }
+}
