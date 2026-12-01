@@ -645,7 +645,10 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
     }
   }
 
-  const confirmedCount = studentData.confirmedCompletedTopics.length;
+  const validTopicIds = new Set(
+    globalData.curriculum.flatMap(subject => subject.papers.flatMap(paper => paper.chapters.flatMap(chapter => chapter.topics.map(topic => topic.id))))
+  );
+  const confirmedCount = studentData.confirmedCompletedTopics.filter(topicId => validTopicIds.has(topicId)).length;
   const overallCompletionPercentage = totalTopics > 0 ? Math.round((confirmedCount / totalTopics) * 100) : 0;
   const overallRemainingPercentage = 100 - overallCompletionPercentage;
 
