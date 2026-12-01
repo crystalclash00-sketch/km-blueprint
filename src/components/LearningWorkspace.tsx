@@ -49,6 +49,12 @@ export const LearningWorkspace: React.FC = () => {
   const currentChapter = currentPaper.chapters.find(c => c.id === selectedChapterId) || currentPaper.chapters[0];
   const currentTopic = currentChapter.topics.find(t => t.id === selectedTopicId) || currentChapter.topics[0];
 
+  const hasChapterDiagram =
+    (currentSubject.id === 'bio' && currentChapter.id === 'bio-1-1') ||
+    (currentSubject.id === 'phy' && currentChapter.title.toLowerCase().includes('ভেক্টর')) ||
+    (currentSubject.id === 'chem' && (currentChapter.title.toLowerCase().includes('জৈব') || currentChapter.title.toLowerCase().includes('হাইড্রোকার্বন'))) ||
+    (currentSubject.id === 'ict' && (currentChapter.title.toLowerCase().includes('লজিক') || currentChapter.title.toLowerCase().includes('ডিজিটাল')));
+
   const isConfirmed = studentData.confirmedCompletedTopics.includes(currentTopic?.id || '');
 
   // Handle note save
@@ -218,14 +224,13 @@ export const LearningWorkspace: React.FC = () => {
                 {currentSubject.id === 'phy' && currentChapter.title.toLowerCase().includes('ভেক্টর') && <VectorResolutionSvg />}
                 {currentSubject.id === 'chem' && (currentChapter.title.toLowerCase().includes('জৈব') || currentChapter.title.toLowerCase().includes('হাইড্রোকার্বন')) && <BenzeneNitrationSvg />}
                 {currentSubject.id === 'ict' && (currentChapter.title.toLowerCase().includes('লজিক') || currentChapter.title.toLowerCase().includes('ডিজিটাল')) && <IctLogicGatesSvg />}
-                {!((currentSubject.id === 'bio' && currentChapter.id === 'bio-1-1') || (currentSubject.id === 'phy' && currentChapter.title.toLowerCase().includes('ভেক্টর')) || (currentSubject.id === 'chem' && (currentChapter.title.toLowerCase().includes('জৈব') || currentChapter.title.toLowerCase().includes('হাইড্রোকার্বন'))) || (currentSubject.id === 'ict' && (currentChapter.title.toLowerCase().includes('লজিক') || currentChapter.title.toLowerCase().includes('ডিজিটাল'))) && (
+                {!hasChapterDiagram && (
                   <div className="rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 p-6 text-center">
                     <ImageIcon className="w-8 h-8 mx-auto text-slate-400 mb-2" />
                     <p className="text-sm font-semibold text-slate-700 dark:text-slate-200">এই অধ্যায়ের নির্দিষ্ট ডায়াগ্রাম এখনো যুক্ত হয়নি</p>
                     <p className="text-xs text-slate-500 mt-1">এখানে শুধু এই বিষয় ও অধ্যায়ের সঙ্গে সম্পর্কিত চিত্র দেখানো হবে।</p>
                   </div>
-                )}
-              </div>
+                )}              </div>
             )}
 
             {activeTab === 'lesson' && (
