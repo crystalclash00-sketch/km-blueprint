@@ -253,6 +253,7 @@ export const QuestionBankView: React.FC = () => {
   const {
     curriculum,
     questionBank,
+    activePage,
     selectedSubjectId,
     setSelectedSubjectId,
     selectedPaperNumber,
@@ -264,7 +265,7 @@ export const QuestionBankView: React.FC = () => {
     studentData
   } = useApp();
 
-  const [activeTabMode, setActiveTabMode] = useState<'mcq' | 'cq'>('mcq');
+  const [activeTabMode, setActiveTabMode] = useState<'mcq' | 'cq'>(activePage === 'cq_practice' ? 'cq' : 'mcq');
   const [filterSource, setFilterSource] = useState<'all' | 'board' | 'varsity' | 'km'>('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [expandedSolutions, setExpandedSolutions] = useState<Record<string, boolean>>({});
@@ -287,10 +288,7 @@ export const QuestionBankView: React.FC = () => {
       // Paper match
       if (q.paperNumber !== currentPaper.paperNumber) return false;
       // Chapter match
-      if (currentChapter && q.chapterId && q.chapterId !== currentChapter.id) {
-        // Also allow matching if subject has few questions
-        // Keep chapter filter active if matching questions exist
-      }
+      if (currentChapter && q.chapterId !== currentChapter.id) return false;
 
       // Source filter
       if (filterSource === 'board' && q.origin !== 'Official Board Question') return false;
@@ -313,6 +311,7 @@ export const QuestionBankView: React.FC = () => {
     return defaultCreativeQuestions.filter(cq => {
       if (cq.subjectId !== currentSubject.id) return false;
       if (cq.paperNumber !== currentPaper.paperNumber) return false;
+      if (currentChapter && cq.chapterId !== currentChapter.id) return false;
       if (searchQuery.trim()) {
         const query = searchQuery.toLowerCase();
         return cq.stimulus.toLowerCase().includes(query) || cq.subQuestions.some(sq => sq.question.toLowerCase().includes(query));
