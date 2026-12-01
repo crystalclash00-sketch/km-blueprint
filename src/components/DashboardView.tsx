@@ -287,6 +287,14 @@ export const DashboardView: React.FC = () => {
                   <div className="text-[10px] text-slate-400 mt-2">
                     {sub.papers.length} পত্র • {sub.papers.reduce((sum, paper) => sum + paper.chapters.length, 0)} অধ্যায় • {subCompleted} টপিক সম্পন্ন
                   </div>
+                  <div className="mt-3 pt-3 border-t border-slate-200/70 dark:border-slate-700/70 grid grid-cols-1 gap-1.5">
+                    {sub.papers.map(paper => (
+                      <div key={paper.id} className="flex items-center justify-between gap-2 text-[10px] text-slate-500 dark:text-slate-400">
+                        <span className="truncate">{paper.paperNumber === 1 ? '১ম পত্র' : '২য় পত্র'}</span>
+                        <span className="shrink-0">{paper.chapters.length} অধ্যায়</span>
+                      </div>
+                    ))}
+                  </div>
                 </div>
               );
             })}
