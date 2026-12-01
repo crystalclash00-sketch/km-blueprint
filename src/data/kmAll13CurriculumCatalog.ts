@@ -27,7 +27,7 @@ export const nctb13SubjectMasterCatalog: OfficialCurriculumPaperInfo[] = [
     code: '101',
     paperNumber: 1,
     paperTitle: 'বাংলা ১ম পত্র (সাহিত্য পাঠ ও সহপাঠ)',
-    totalOfficialChapters: 24,
+    totalOfficialChapters: 26,
     officialChapters: [
       // গদ্য (১২টি)
       { chapterNumber: 1, title: 'বাঙ্গালার নব্য লেখকদিগের প্রতি নিবেদন — বঙ্কিমচন্দ্র চট্টোপাধ্যায়', englishTitle: 'Banglar Nobyo Lekhokder Proti Nibedon', coreConcepts: ['সত্যের উপাসনা', 'নিষ্কাম সাহিত্যসাধনা', 'অলংকার বর্জন'], importance: 'High Priority' },
@@ -55,7 +55,9 @@ export const nctb13SubjectMasterCatalog: OfficialCurriculumPaperInfo[] = [
       { chapterNumber: 21, title: 'ফেব্রুয়ারি ১৯৬৯ — শামসুর রাহমান', englishTitle: 'February 1969', coreConcepts: ['গণঅভ্যুত্থান', 'একুশের অবিনাশী চেতনা', 'আসাদের রক্তমাখা শার্ট'], importance: 'Most Important (3-Star)' },
       { chapterNumber: 22, title: 'আমি কিংবদন্তির কথা বলছি — আবু জাফর ওবায়দুল্লাহ', englishTitle: 'Ami Kingbodontir Kotha Bolchi', coreConcepts: ['পূর্বপুরুষের লড়াই', 'শ্রম ও ঐতিহ্য', 'মুক্তির কবিতা'], importance: 'High Priority' },
       { chapterNumber: 23, title: 'নূরলদীনের কথা মনে পড়ে যায় — সৈয়দ শামসুল হক', englishTitle: 'Nuruldeener Kotha Mone Pore Jay', coreConcepts: ['কৃষক বিদ্রোহ', 'জাগো বাহে স্লোগান', 'মুক্তিযুদ্ধ ও প্রতিরোধ'], importance: 'Most Important (3-Star)' },
-      { chapterNumber: 24, title: 'ছবি — আবু হেনা মোস্তফা কামাল', englishTitle: 'Chhobi', coreConcepts: ['শহীদের রক্তঋণ', 'স্বাধীনতার প্রকৃত মূল্য', 'সুবিধাবাদের বিরুদ্ধে শ্লেষ'], importance: 'High Priority' }
+      { chapterNumber: 24, title: 'ছবি — আবু হেনা মোস্তফা কামাল', englishTitle: 'Chhobi', coreConcepts: ['শহীদের রক্তঋণ', 'স্বাধীনতার প্রকৃত মূল্য', 'সুবিধাবাদের বিরুদ্ধে শ্লেষ'], importance: 'High Priority' },
+      { chapterNumber: 25, title: 'লালসালু — সৈয়দ ওয়ালীউল্লাহ', englishTitle: 'Lalsalu (Novel)', coreConcepts: ['মজিদ চরিত্র ও ধর্মব্যবসা', 'গ্রামীণ সমাজ ও কুসংস্কার', 'ক্ষমতা ও শোষণ'], importance: 'Most Important (3-Star)' },
+      { chapterNumber: 26, title: 'সিরাজউদ্দৌলা — সিকান্দার আবু জাফর', englishTitle: 'Sirajuddaula (Drama)', coreConcepts: ['নবাব সিরাজের চরিত্র', 'মীরজাফরের বিশ্বাসঘাতকতা', 'দেশপ্রেম ও ষড়যন্ত্র'], importance: 'Most Important (3-Star)' }
     ]
   },
 
