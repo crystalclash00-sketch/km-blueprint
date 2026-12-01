@@ -118,8 +118,8 @@ const MainContentRouter: React.FC = () => {
     case 'notifications':
     case 'achievements':
     case 'statistics':
-    default:
       return <DashboardView />;
+
     case 'previous_board_papers':
     case 'cq_practice':
       return <QuestionBankView />;
