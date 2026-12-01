@@ -85,7 +85,7 @@ export const Sidebar: React.FC = () => {
   };
 
   return (
-    <aside className="w-64 shrink-0 hidden md:block border-l border-slate-200 dark:border-slate-800 bg-white/70 dark:bg-slate-900/70 backdrop-blur-md p-4 space-y-6 select-none transition-colors">
+    <aside className="w-64 shrink-0 hidden lg:block border-l border-slate-200 dark:border-slate-800 bg-white/70 dark:bg-slate-900/70 backdrop-blur-md p-4 space-y-6 select-none transition-colors">
       {sidebarNavSections.map((section, idx) => {
         const visibleItems = section.items.filter(item => !item.ownerOnly || isOwner);
         if (visibleItems.length === 0) return null;
