@@ -53,7 +53,7 @@ export const Navbar: React.FC = () => {
         </div>
 
         {/* Center: Overall Progress Mini-Indicator */}
-        <div className="hidden md:flex items-center gap-3 bg-slate-100 dark:bg-slate-800/60 px-3.5 py-1.5 rounded-full border border-slate-200 dark:border-slate-700">
+        <div className="hidden lg:flex items-center gap-3 bg-slate-100 dark:bg-slate-800/60 px-3.5 py-1.5 rounded-full border border-slate-200 dark:border-slate-700">
           <GraduationCap className="w-4 h-4 text-blue-600 dark:text-blue-400" />
           <span className="text-xs font-semibold text-slate-700 dark:text-slate-200">
             সিলেবাস অগ্রগতি:
@@ -120,7 +120,7 @@ export const Navbar: React.FC = () => {
           <button
             onClick={() => setIsMobileNavOpen(true)}
             aria-label="মেনু খুলুন"
-            className="md:hidden p-2 rounded-xl text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition"
+            className="lg:hidden p-2 rounded-xl text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition"
           >
             <Menu className="w-5 h-5" />
           </button>
