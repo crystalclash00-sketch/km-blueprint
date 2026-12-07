@@ -340,11 +340,11 @@ export const QuestionBankView: React.FC = () => {
   };
 
   return (
-    <div className="space-y-6 pb-12 animate-fade-in">
+    <div className="w-full min-w-0 space-y-4 sm:space-y-6 pb-24 sm:pb-12 animate-fade-in">
       {/* Header */}
       <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <div>
-          <div className="flex items-center gap-2 mb-1">
+          <div className="flex flex-wrap items-center gap-2 mb-1">
             <span className="text-xs font-bold px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-700 dark:bg-blue-900/40 dark:text-blue-300">
               K&M ভেরিফাইড প্রশ্ন ভাণ্ডার
             </span>
@@ -362,7 +362,7 @@ export const QuestionBankView: React.FC = () => {
 
         <button
           onClick={handleLaunchPracticeExam}
-          className="px-4 py-2.5 rounded-2xl text-xs font-bold bg-gradient-to-r from-blue-600 to-indigo-600 text-white hover:from-blue-700 hover:to-indigo-700 shadow-md shadow-blue-500/20 flex items-center gap-2 shrink-0"
+          className="w-full sm:w-auto justify-center px-4 py-2.5 rounded-2xl text-xs font-bold bg-gradient-to-r from-blue-600 to-indigo-600 text-white hover:from-blue-700 hover:to-indigo-700 shadow-md shadow-blue-500/20 flex items-center gap-2 shrink-0"
         >
           <Sparkles className="w-4 h-4" />
           <span>এই অধ্যায়ের লাইভ টেস্ট দিন</span>
@@ -449,9 +449,9 @@ export const QuestionBankView: React.FC = () => {
       </div>
 
       {/* LEVEL 3: Mode Toggle (MCQ vs CQ) & Filters */}
-      <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 bg-white dark:bg-slate-900 p-3 sm:p-4 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-sm">
+      <div className="min-w-0 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 bg-white dark:bg-slate-900 p-3 sm:p-4 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-sm">
         {/* MCQ vs CQ Toggle */}
-        <div className="flex items-center bg-slate-100 dark:bg-slate-800 p-1 rounded-2xl shrink-0">
+        <div className="grid grid-cols-2 w-full sm:w-auto items-center bg-slate-100 dark:bg-slate-800 p-1 rounded-2xl shrink-0">
           <button
             onClick={() => setActiveTabMode('mcq')}
             className={`px-4 py-2 rounded-xl text-xs font-bold transition ${
@@ -475,7 +475,7 @@ export const QuestionBankView: React.FC = () => {
         </div>
 
         {/* Search & Origin Filter */}
-        <div className="flex items-center gap-2 flex-1 max-w-lg">
+        <div className="flex flex-col sm:flex-row items-stretch gap-2 flex-1 min-w-0 max-w-lg">
           <div className="relative flex-1">
             <Search className="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" />
             <input
@@ -491,7 +491,7 @@ export const QuestionBankView: React.FC = () => {
             <select
               value={filterSource}
               onChange={e => setFilterSource(e.target.value as any)}
-              className="px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 font-medium"
+              className="w-full sm:w-auto max-w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 font-medium"
             >
               <option value="all">সকল প্রশ্ন (২০১০-২০২৬)</option>
               <option value="board">অফিসিয়াল বোর্ড প্রশ্ন</option>
@@ -510,10 +510,10 @@ export const QuestionBankView: React.FC = () => {
               return (
                 <div
                   key={q.id}
-                  className="bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-6 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4"
+                  className="min-w-0 bg-white dark:bg-slate-900 rounded-2xl sm:rounded-3xl p-3.5 sm:p-6 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4"
                 >
                   {/* Question Header & Meta */}
-                  <div className="flex items-center justify-between text-xs">
+                  <div className="flex flex-wrap items-start justify-between gap-2 text-xs">
                     <div className="flex items-center gap-2">
                       <span className="font-bold text-blue-600 dark:text-blue-400 uppercase">
                         {currentSubject.name} • {currentPaper.title}
@@ -566,7 +566,7 @@ export const QuestionBankView: React.FC = () => {
                   )}
 
                   {/* Separate answer and explanation controls */}
-                  <div className="pt-2 flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 dark:border-slate-800">
+                  <div className="pt-2 flex flex-col sm:flex-row flex-wrap items-start sm:items-center justify-between gap-2 border-t border-slate-100 dark:border-slate-800">
                     <div className="flex flex-wrap items-center gap-4">
                       <button
                         onClick={() => setExpandedAnswers(prev => ({ ...prev, [q.id]: !prev[q.id] }))}
@@ -619,7 +619,7 @@ export const QuestionBankView: React.FC = () => {
                   className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5"
                 >
                   {/* CQ Meta */}
-                  <div className="flex items-center justify-between text-xs pb-3 border-b border-slate-100 dark:border-slate-800">
+                  <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-xs pb-3 border-b border-slate-100 dark:border-slate-800">
                     <span className="font-bold text-purple-600 dark:text-purple-400 uppercase tracking-wide">
                       সৃজনশীল প্রশ্ন নং {cqIdx + 1} • {cq.chapterTitle}
                     </span>
@@ -645,7 +645,7 @@ export const QuestionBankView: React.FC = () => {
                         key={sq.part}
                         className="p-4 rounded-2xl bg-white dark:bg-slate-850 border border-slate-200 dark:border-slate-800 space-y-2 text-xs"
                       >
-                        <div className="flex items-center justify-between">
+                        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5">
                           <span className="font-bold text-sm text-slate-900 dark:text-white">
                             {sq.part}. {sq.question}
                           </span>
