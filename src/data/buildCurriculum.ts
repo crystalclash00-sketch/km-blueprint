@@ -25,7 +25,7 @@ const makeTopics = (chapterId: string, concepts: string[], existing?: TopicItem[
 
 const banglaSection = (paperNumber: 1 | 2, chapterNumber: number): string | undefined => {
   if (paperNumber !== 1) return 'ব্যাকরণ ও নির্মিতি';
-  if (chapterNumber <= 12) return 'গদ্য';
+  if (chapterNumber <= 12 || chapterNumber === 27) return 'গদ্য';
   if (chapterNumber <= 24) return 'পদ্য';
   if (chapterNumber === 25) return 'সহপাঠ — উপন্যাস';
   if (chapterNumber === 26) return 'সহপাঠ — নাটক';
