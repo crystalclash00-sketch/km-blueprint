@@ -155,7 +155,7 @@ export const HscLibraryView: React.FC = () => {
             studentData.confirmedCompletedTopics.includes(t.id)
           ).length;
           const chapPercentage = chapter.topics.length > 0 ? Math.round((completedInChap / chapter.topics.length) * 100) : 0;
-          const chapterMcqCount = questionBank.filter(q => q.subjectId === currentSubject.id && q.paperNumber === currentPaper.paperNumber && q.chapterId === chapter.id && q.type === 'MCQ').length;
+          const chapterMcqCount = questionBank.filter(q => q.subjectId === currentSubject.id && Number(q.paperNumber) === Number(currentPaper.paperNumber) && q.chapterId === chapter.id).length;
 
           return (
             <div
