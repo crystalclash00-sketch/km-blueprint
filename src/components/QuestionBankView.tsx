@@ -269,7 +269,6 @@ export const QuestionBankView: React.FC = () => {
   const [filterSource, setFilterSource] = useState<'all' | 'board' | 'varsity' | 'km'>('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [expandedAnswers, setExpandedAnswers] = useState<Record<string, boolean>>({});
-  const [expandedSolutions, setExpandedSolutions] = useState<Record<string, boolean>>({});
   const [expandedCqs, setExpandedCqs] = useState<Record<string, boolean>>({ 'cq-phy-1': true });
 
   // 1. Current Subject
@@ -320,10 +319,6 @@ export const QuestionBankView: React.FC = () => {
       return true;
     });
   }, [currentSubject.id, currentPaper.paperNumber, searchQuery]);
-
-  const toggleSolution = (id: string) => {
-    setExpandedSolutions(prev => ({ ...prev, [id]: !prev[id] }));
-  };
 
   const toggleCq = (id: string) => {
     setExpandedCqs(prev => ({ ...prev, [id]: !prev[id] }));
@@ -512,7 +507,6 @@ export const QuestionBankView: React.FC = () => {
           {filteredMcqs.length > 0 ? (
             filteredMcqs.map((q, idx) => {
               const isAnswerVisible = !!expandedAnswers[q.id];
-              const isExpanded = !!expandedSolutions[q.id];
               return (
                 <div
                   key={q.id}
@@ -581,13 +575,6 @@ export const QuestionBankView: React.FC = () => {
                         <span>{isAnswerVisible ? 'উত্তর লুকান' : 'শুধু উত্তর দেখুন'}</span>
                         {isAnswerVisible ? <ChevronDown className="w-3.5 h-3.5" /> : <ChevronRight className="w-3.5 h-3.5" />}
                       </button>
-                      <button
-                        onClick={() => toggleSolution(q.id)}
-                        className="text-xs font-bold text-blue-600 dark:text-blue-400 hover:underline flex items-center gap-1"
-                      >
-                        <span>{isExpanded ? 'ব্যাখ্যা লুকান' : 'ব্যাখ্যা দেখুন'}</span>
-                        {isExpanded ? <ChevronDown className="w-3.5 h-3.5" /> : <ChevronRight className="w-3.5 h-3.5" />}
-                      </button>
                     </div>
                     <span className="text-[11px] text-slate-400 font-mono">
                       {q.origin}
@@ -602,42 +589,7 @@ export const QuestionBankView: React.FC = () => {
                     </div>
                   )}
 
-                  {/* Expanded Solution & Why Incorrect Analysis */}
-                  {isExpanded && (
-                    <div className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 space-y-3 animate-fade-in text-xs">
-                      <div>
-                        <p className="text-slate-700 dark:text-slate-300 leading-relaxed">
-                          <strong>ব্যাখ্যা: </strong>{q.explanation || 'এই প্রশ্নের বিস্তারিত ব্যাখ্যা এখনো যোগ করা হয়নি।'}
-                        </p>
-                      </div>
 
-                      {q.stepByStepSolution && q.stepByStepSolution.length > 0 && (
-                        <div className="p-3 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 space-y-1">
-                          <span className="font-bold text-slate-900 dark:text-white block mb-0.5">
-                            স্টেপ-বাই-স্টেপ সমাধান (Mathematical Steps):
-                          </span>
-                          <ol className="list-decimal list-inside space-y-1 text-slate-600 dark:text-slate-400 font-mono">
-                            {q.stepByStepSolution.map((step, sIdx) => (
-                              <li key={sIdx}>{step}</li>
-                            ))}
-                          </ol>
-                        </div>
-                      )}
-
-                      {q.whyIncorrect && q.whyIncorrect.length > 0 && (
-                        <div className="space-y-1 pt-1">
-                          <span className="font-bold text-slate-700 dark:text-slate-300 block mb-0.5">
-                            অপশনভিত্তিক ভুল বিশ্লেষণ (Why Other Options are Incorrect):
-                          </span>
-                          <ul className="list-disc list-inside space-y-0.5 text-slate-500">
-                            {q.whyIncorrect.map((w, wIdx) => (
-                              <li key={wIdx}>{w}</li>
-                            ))}
-                          </ul>
-                        </div>
-                      )}
-                    </div>
-                  )}
                 </div>
               );
             })
