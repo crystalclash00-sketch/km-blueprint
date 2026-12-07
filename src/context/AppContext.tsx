@@ -683,7 +683,7 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
         invitations,
         generateNewInviteCode,
         curriculum: globalData.curriculum,
-        questionBank: [...kmQuestionsList, ...banglaNabyaLekhokMCQs, ...banglaOporichitaMCQs],
+        questionBank: [...kmQuestionsList.filter(q => q.id !== 'q-ban-1'), ...banglaNabyaLekhokMCQs, ...banglaOporichitaMCQs],
         researchItems: globalData.researchItems,
         hscConfig,
         hscCountdown,
