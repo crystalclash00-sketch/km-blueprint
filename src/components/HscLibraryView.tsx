@@ -72,7 +72,7 @@ export const HscLibraryView: React.FC = () => {
   };
 
   return (
-    <div className="space-y-6 pb-12 animate-fade-in">
+    <div className="w-full min-w-0 space-y-4 sm:space-y-6 pb-24 sm:pb-12 animate-fade-in">
       {/* Header */}
       <div>
         <h2 className="text-xl sm:text-2xl font-black text-slate-900 dark:text-white">
@@ -114,7 +114,7 @@ export const HscLibraryView: React.FC = () => {
       </div>
 
       {/* Paper Switcher (1st Paper vs 2nd Paper) */}
-      <div className="flex items-center gap-3">
+      <div className="flex flex-wrap items-center gap-2 sm:gap-3">
         {currentSubject.papers.map(paper => (
           <button
             key={paper.id}
@@ -134,8 +134,8 @@ export const HscLibraryView: React.FC = () => {
       </div>
 
       {/* Three learning paths for every subject */}
-      <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-        <button onClick={() => setStudyMode('learn')} className={`rounded-2xl border p-4 text-left transition ${studyMode === 'learn' ? 'border-blue-500 bg-blue-50 dark:bg-blue-950/30' : 'border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900'}`}>
+      <div className="grid grid-cols-3 gap-2 sm:gap-3">
+        <button onClick={() => setStudyMode('learn')} className={`min-w-0 rounded-2xl border p-3 sm:p-4 text-left transition ${studyMode === 'learn' ? 'border-blue-500 bg-blue-50 dark:bg-blue-950/30' : 'border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900'}`}>
           <BookOpen className="w-6 h-6 text-blue-600 mb-2" /><div className="font-bold text-sm text-slate-900 dark:text-white">শিখি</div><p className="text-xs text-slate-500 mt-1">নোট, ব্যাখ্যা ও উদাহরণ</p>
         </button>
         <button onClick={() => setStudyMode('mcq')} className={`rounded-2xl border p-4 text-left transition ${studyMode === 'mcq' ? 'border-blue-500 bg-blue-50 dark:bg-blue-950/30' : 'border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900'}`}>
@@ -146,7 +146,7 @@ export const HscLibraryView: React.FC = () => {
         </button>
       </div>
 
-      {studyMode && <div className="rounded-2xl bg-blue-50 dark:bg-blue-950/30 border border-blue-100 dark:border-blue-900 p-4"><div className="font-bold text-sm text-blue-900 dark:text-blue-200">{studyMode === 'learn' ? 'শিখি' : studyMode === 'mcq' ? 'MCQ অনুশীলন' : 'CQ অনুশীলন'} — অধ্যায় নির্বাচন করুন</div><p className="text-xs text-blue-700 dark:text-blue-300 mt-1">{currentSubject.name} • {currentPaper.title}</p></div>}
+      {studyMode && <div className="rounded-2xl bg-blue-50 dark:bg-blue-950/30 border border-blue-100 dark:border-blue-900 p-3 sm:p-4"><div className="font-bold text-sm text-blue-900 dark:text-blue-200">{studyMode === 'learn' ? 'শিখি' : studyMode === 'mcq' ? 'MCQ অনুশীলন' : 'CQ অনুশীলন'} — অধ্যায় নির্বাচন করুন</div><p className="text-xs text-blue-700 dark:text-blue-300 mt-1">{currentSubject.name} • {currentPaper.title}</p></div>}
 
       {/* Chapters Grid: shown only after choosing one of the three modes */}
       {studyMode && <div className="space-y-4">
@@ -160,11 +160,11 @@ export const HscLibraryView: React.FC = () => {
           return (
             <div
               key={chapter.id}
-              className="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-md transition"
+              className="min-w-0 bg-white dark:bg-slate-900 rounded-2xl sm:rounded-3xl p-3.5 sm:p-6 border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-md transition"
             >
               <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 mb-4">
                 <div>
-                  <div className="flex items-center gap-2 mb-1">
+                  <div className="flex flex-wrap items-center gap-2 mb-1">
                     <span className="text-[11px] font-bold px-2 py-0.5 rounded-md bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300 font-mono">
                       অধ্যায় {chapter.chapterNumber}
                     </span>
@@ -185,7 +185,7 @@ export const HscLibraryView: React.FC = () => {
                 </div>
 
                 {/* Chapter Progress & Workspace Action */}
-                <div className="flex items-center gap-4 w-full sm:w-auto justify-between sm:justify-end shrink-0 pt-2 sm:pt-0">
+                <div className="flex flex-wrap items-center gap-3 w-full sm:w-auto justify-between sm:justify-end shrink-0 pt-2 sm:pt-0">
                   <div className="text-right">
                     {studyMode === 'learn' ? (
                       <>
@@ -209,7 +209,7 @@ export const HscLibraryView: React.FC = () => {
 
                   <button
                     onClick={() => handleOpenChapterMode(chapter)}
-                    className="px-4 py-2.5 rounded-xl text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 shadow-sm flex items-center gap-1.5"
+                    className="w-full sm:w-auto justify-center px-3 sm:px-4 py-2.5 rounded-xl text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 shadow-sm flex items-center gap-1.5"
                   >
                     <span>{studyMode === 'learn' ? 'পড়া শুরু' : studyMode === 'mcq' ? 'MCQ প্রশ্ন দেখুন' : 'CQ দেখুন'}</span>
                     <ArrowRight className="w-4 h-4" />
