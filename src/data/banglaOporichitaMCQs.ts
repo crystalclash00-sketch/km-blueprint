@@ -9,7 +9,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "অনুপমের বাবার প্রথম অবসর ছিল কোনটি?**",
+    "questionText": "অনুপমের বাবার প্রথম অবসর ছিল কোনটি?",
     "options": [
       "তীর্থযাত্রা",
       "চাকরি থেকে অবসর",
@@ -28,7 +28,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'আমি যা বলিব তাই হইবে'-'অপরিচিতা' গল্পে উক্তিটি কার?**",
+    "questionText": "'আমি যা বলিব তাই হইবে'-'অপরিচিতা' গল্পে উক্তিটি কার?",
     "options": [
       "অনুপমের",
       "শম্ভুবাবুর",
@@ -66,7 +66,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'অপরিচিতা' গল্পের কথকের নাম কী?**",
+    "questionText": "'অপরিচিতা' গল্পের কথকের নাম কী?",
     "options": [
       "অনুপম",
       "কল্যাণী",
@@ -85,7 +85,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "\"আমার কন্যার গহনা আমি চুরি করিব একথা যারা মনে করে তাদের হাতে আমি কন্যা দিতে পারি না।\" 'অপরিচিতা' গল্পের উক্তিটিতে শম্ভুনাথ বাবুর কোন মনোভাবের প্রকাশ ঘটেছে?**",
+    "questionText": "\"আমার কন্যার গহনা আমি চুরি করিব একথা যারা মনে করে তাদের হাতে আমি কন্যা দিতে পারি না।\" 'অপরিচিতা' গল্পের উক্তিটিতে শম্ভুনাথ বাবুর কোন মনোভাবের প্রকাশ ঘটেছে?",
     "options": [
       "একগুঁয়েমি",
       "অহংবোধ",
@@ -104,7 +104,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "কোন ঘটনাকে 'অপরিচিতা' গল্পের শীর্ষ মুহূর্ত বলা যায়?**",
+    "questionText": "কোন ঘটনাকে 'অপরিচিতা' গল্পের শীর্ষ মুহূর্ত বলা যায়?",
     "options": [
       "রেলগাড়িতে কল্যাণীর সাথে অনুপমের সাক্ষাৎ",
       "কল্যাণী কর্তৃক বিবাহ প্রস্তাব প্রত্যাখ্যান",
@@ -123,7 +123,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'অচলায়তন' রবীন্দ্রনাথের কোন ধরনের গ্রন্থ?**",
+    "questionText": "'অচলায়তন' রবীন্দ্রনাথের কোন ধরনের গ্রন্থ?",
     "options": [
       "উপন্যাস",
       "ছোটগল্প",
@@ -142,7 +142,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'অপরিচিতা' গল্পে কোন বয়সটা না দৈর্ঘ্যে না গুণে বড়?**",
+    "questionText": "'অপরিচিতা' গল্পে কোন বয়সটা না দৈর্ঘ্যে না গুণে বড়?",
     "options": [
       "সাতাশ বছর",
       "উনিশ বছর",
@@ -199,7 +199,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'অপরিচিতা' গল্পে 'মকরমুখো' বলতে যার মুখাবয়ব বোঝানো হয়েছে--**",
+    "questionText": "'অপরিচিতা' গল্পে 'মকরমুখো' বলতে যার মুখাবয়ব বোঝানো হয়েছে--",
     "options": [
       "কুমিরের",
       "ঘোড়ার",
@@ -218,7 +218,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "\"প্রমাণ হইয়া গেছে, আমি কেহই নই।\"-'অপরিচিতা' গল্পের এই উক্তিতে 'আমি কেহই নই' বলতে অনুপমের কী বোঝানো হয়েছে?**",
+    "questionText": "\"প্রমাণ হইয়া গেছে, আমি কেহই নই।\"-'অপরিচিতা' গল্পের এই উক্তিতে 'আমি কেহই নই' বলতে অনুপমের কী বোঝানো হয়েছে?",
     "options": [
       "হীনম্মন্যতা",
       "ক্ষমতাহীনতা",
@@ -237,7 +237,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "পুরুষতন্ত্রের অমানবিকতার স্ফূরণ ঘটেছে কোন গল্পে?**",
+    "questionText": "পুরুষতন্ত্রের অমানবিকতার স্ফূরণ ঘটেছে কোন গল্পে?",
     "options": [
       "মাসি-পিসি",
       "বিলাসী",
@@ -256,7 +256,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "বিয়ের আলোচনার সময় অনুপমের বয়স কত ছিল?**",
+    "questionText": "বিয়ের আলোচনার সময় অনুপমের বয়স কত ছিল?",
     "options": [
       "বাইশ",
       "তেইশ",
@@ -275,7 +275,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'অপরিচিতা' গল্পে কল্যাণীকে আর্শীবাদ করতে যায়-**",
+    "questionText": "'অপরিচিতা' গল্পে কল্যাণীকে আর্শীবাদ করতে যায়-",
     "options": [
       "মা",
       "হরিশ",
@@ -294,7 +294,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'তবু ইহার বিশেষ মূল্য আছে'- এখানে মূল্য বলতে বোঝানো হয়েছে-**",
+    "questionText": "'তবু ইহার বিশেষ মূল্য আছে'- এখানে মূল্য বলতে বোঝানো হয়েছে-",
     "options": [
       "কল্যাণীর কর্মের",
       "অনুপমের জীবনের",
@@ -313,7 +313,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "কলি যে চারপোয়া হইয়া আসিল।- বাক্যটিতে 'চারপোয়া' শব্দটি কী অর্থে ব্যবহৃত হয়েছে?**",
+    "questionText": "কলি যে চারপোয়া হইয়া আসিল।- বাক্যটিতে 'চারপোয়া' শব্দটি কী অর্থে ব্যবহৃত হয়েছে?",
     "options": [
       "সের",
       "কেজি",
@@ -332,7 +332,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'অপরিচিতা' গল্পে 'জড়িমা' শব্দের অর্থ কী?**",
+    "questionText": "'অপরিচিতা' গল্পে 'জড়িমা' শব্দের অর্থ কী?",
     "options": [
       "অনাড়ষ্ট",
       "অসাড়",
@@ -370,7 +370,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'শেষের কবিতা' রবীন্দ্রনাথ ঠাকুর-এর কোন জাতীয় গ্রন্থ?**",
+    "questionText": "'শেষের কবিতা' রবীন্দ্রনাথ ঠাকুর-এর কোন জাতীয় গ্রন্থ?",
     "options": [
       "কাব্যগ্রন্থ",
       "ছোটগল্প",
@@ -389,7 +389,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "‘অপরিচিতা' গল্পে কল্যাণীকে আশীর্বাদ করতে যায় কে?**",
+    "questionText": "‘অপরিচিতা' গল্পে কল্যাণীকে আশীর্বাদ করতে যায় কে?",
     "options": [
       "হরিশ",
       "মামা",
@@ -408,7 +408,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "‘তবু ইহার বিশেষ মূল্য আছে' এখানে মূল্য বলতে বোঝানো হয়েছে-**",
+    "questionText": "‘তবু ইহার বিশেষ মূল্য আছে' এখানে মূল্য বলতে বোঝানো হয়েছে-",
     "options": [
       "অনুপমের জীবন",
       "কল্যাণীর জীবন",
@@ -427,7 +427,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'অপরিচিতা' গল্পের শীর্ষ-মুহূর্ত কোনটি?**",
+    "questionText": "'অপরিচিতা' গল্পের শীর্ষ-মুহূর্ত কোনটি?",
     "options": [
       "শম্ভুনাথ সেনের কন্যা সম্প্রদানে অসম্মতি",
       "ট্রেনে কল্যাণীর সাক্ষাৎ মুহূর্ত",
@@ -446,7 +446,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "মামাকে অনুপম তার ভাগ্য দেবতার এজেন্ট বলেছিল কেন?**",
+    "questionText": "মামাকে অনুপম তার ভাগ্য দেবতার এজেন্ট বলেছিল কেন?",
     "options": [
       "মামা অনুপমকে স্বাধীনতা দেওয়ায়",
       "অনুপমের সবকিছু মামার নিয়ন্ত্রণে থাকায়",
@@ -465,7 +465,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "অনুপমের বিয়ে সম্বন্ধে মামা আর কথা তোলেননি কেন?**",
+    "questionText": "অনুপমের বিয়ে সম্বন্ধে মামা আর কথা তোলেননি কেন?",
     "options": [
       "রাগে",
       "লজ্জায়",
@@ -484,7 +484,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'অপরিচিতা' গল্পের কল্যাণী কীসের প্রতীক?**",
+    "questionText": "'অপরিচিতা' গল্পের কল্যাণী কীসের প্রতীক?",
     "options": [
       "আত্মত্যাগী সর্বংসহা নারীর",
       "পুরুষতান্ত্রিকতায় সমর্পিত নারীর",
@@ -503,7 +503,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'অপরিচিতা' গল্পের বিয়ের অনুষ্ঠানে কন্যার গয়না মাপার ঘটনায় কীসের প্রকাশ ঘটেছে?**",
+    "questionText": "'অপরিচিতা' গল্পের বিয়ের অনুষ্ঠানে কন্যার গয়না মাপার ঘটনায় কীসের প্রকাশ ঘটেছে?",
     "options": [
       "অহমিকা",
       "হীনম্মন্যতা",
@@ -522,7 +522,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "নিচের কোনটি রবীন্দ্রনাথ ঠাকুর কর্তৃক রচিত কাব্যনাট্য?**",
+    "questionText": "নিচের কোনটি রবীন্দ্রনাথ ঠাকুর কর্তৃক রচিত কাব্যনাট্য?",
     "options": [
       "বিসর্জন",
       "শেষ লেখা",
@@ -541,7 +541,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'তাহা হইলে তামাশার যেটুকু বাকি আছে তাহা পুরা হইবে।' এটা বুঝিয়ে দেয়-**",
+    "questionText": "'তাহা হইলে তামাশার যেটুকু বাকি আছে তাহা পুরা হইবে।' এটা বুঝিয়ে দেয়-",
     "options": [
       "কনেপক্ষ",
       "বয়স্করা",
@@ -617,7 +617,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "“মন্দ নয় হে। খাঁটি সোনা বটে।”- কার উক্তি?**",
+    "questionText": "“মন্দ নয় হে। খাঁটি সোনা বটে।”- কার উক্তি?",
     "options": [
       "বিনু দাদার",
       "অনুপমের",
@@ -636,7 +636,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'সেখানে গরিব গৃহস্থের মতোই থাকেন।'- কোন জায়গার কথা বলা হয়েছে?**",
+    "questionText": "'সেখানে গরিব গৃহস্থের মতোই থাকেন।'- কোন জায়গার কথা বলা হয়েছে?",
     "options": [
       "পশ্চিমে",
       "কানপুরে",
@@ -655,7 +655,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'আমার ভাগ্যে প্রজাপতির সঙ্গে পঞ্চশরের কোনো বিরোধ নাই।'- কথাটির মর্মার্থ নিচের কোনটিতে প্রকাশ পেয়েছে?**",
+    "questionText": "'আমার ভাগ্যে প্রজাপতির সঙ্গে পঞ্চশরের কোনো বিরোধ নাই।'- কথাটির মর্মার্থ নিচের কোনটিতে প্রকাশ পেয়েছে?",
     "options": [
       "মদনদেবতার পঞ্চশরের প্রভাব",
       "বিয়ের দেবতার সঙ্গে বিরোধ নেই",
@@ -693,7 +693,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'দক্ষযজ্ঞ' শব্দের অর্থ কী?**",
+    "questionText": "'দক্ষযজ্ঞ' শব্দের অর্থ কী?",
     "options": [
       "যজ্ঞানুষ্ঠান",
       "হট্টগোল",
@@ -712,7 +712,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "রবীন্দ্রনাথ ঠাকুর কত সালে সাহিত্যে নোবেল পুরষ্কার পান?**",
+    "questionText": "রবীন্দ্রনাথ ঠাকুর কত সালে সাহিত্যে নোবেল পুরষ্কার পান?",
     "options": [
       "১৯০৩ খ্রি.",
       "১৯১৩ খ্রি.",
@@ -731,7 +731,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "অনুপমের মামার কোন ধরনের কন্যা পছন্দ নয়?**",
+    "questionText": "অনুপমের মামার কোন ধরনের কন্যা পছন্দ নয়?",
     "options": [
       "গরিবের",
       "ধনীর",
@@ -750,7 +750,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "শানাই, ঢোল ও কাঁসি-এই তিন প্রকার বাদ্যযন্ত্রে সৃষ্ট ঐক্যতানবাদককে বলে—**",
+    "questionText": "শানাই, ঢোল ও কাঁসি-এই তিন প্রকার বাদ্যযন্ত্রে সৃষ্ট ঐক্যতানবাদককে বলে—",
     "options": [
       "রসনচৌকি",
       "দাদরা",
@@ -769,7 +769,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'অপরিচিতা' গল্পে অনুপমের আসল অভিভাবক কে?**",
+    "questionText": "'অপরিচিতা' গল্পে অনুপমের আসল অভিভাবক কে?",
     "options": [
       "হরিশ",
       "মামা",
@@ -788,7 +788,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'অপরিচিতা' গল্পে কল্যাণী \"মাতৃ-আজ্ঞা” বলতে কী বুঝিয়েছে?**",
+    "questionText": "'অপরিচিতা' গল্পে কল্যাণী \"মাতৃ-আজ্ঞা” বলতে কী বুঝিয়েছে?",
     "options": [
       "মায়ের আদেশ",
       "মায়ের অনুরোধ",
@@ -807,7 +807,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'অপরিচিতা' গল্পে কল্যাণীর বিয়ে না করার সিদ্ধান্তের কারণ কী ছিল?**",
+    "questionText": "'অপরিচিতা' গল্পে কল্যাণীর বিয়ে না করার সিদ্ধান্তের কারণ কী ছিল?",
     "options": [
       "পিতৃ আদেশ",
       "লোকলজ্জা",
@@ -826,7 +826,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'অপরিচিতা' গল্পে শম্ভুনাথ সেনের পেশা কী?**",
+    "questionText": "'অপরিচিতা' গল্পে শম্ভুনাথ সেনের পেশা কী?",
     "options": [
       "ব্যবসায়",
       "চিকিৎসা",
@@ -845,7 +845,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "\"ঠাট্টার সম্পর্কটিকে স্থায়ী করিবার ইচ্ছা আমার নাই\"- উক্তিটি কার?**",
+    "questionText": "\"ঠাট্টার সম্পর্কটিকে স্থায়ী করিবার ইচ্ছা আমার নাই\"- উক্তিটি কার?",
     "options": [
       "অনুপম",
       "কল্যাণী",
@@ -864,7 +864,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "অনুপম তার মামাকে 'ফল্গুর বালি' বলার কারণ, তিনি-**",
+    "questionText": "অনুপম তার মামাকে 'ফল্গুর বালি' বলার কারণ, তিনি-",
     "options": [
       "নদীর মতোই গতিশীল",
       "দয়া-মায়াহীন",
@@ -883,7 +883,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'অপরিচিতা' গল্পে কল্যাণী কোন স্টেশনে নেমেছিল?**",
+    "questionText": "'অপরিচিতা' গল্পে কল্যাণী কোন স্টেশনে নেমেছিল?",
     "options": [
       "বনগাঁও",
       "কানপুর",
@@ -921,7 +921,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "পরিবারে অনুপমের আসল অভিভাবক কে?**",
+    "questionText": "পরিবারে অনুপমের আসল অভিভাবক কে?",
     "options": [
       "মা",
       "বাবা",
@@ -940,7 +940,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'অপরিচিতা' কোন পুরুষের জবানিতে লেখা গল্প।**",
+    "questionText": "'অপরিচিতা' কোন পুরুষের জবানিতে লেখা গল্প।",
     "options": [
       "উত্তম পুরুষ",
       "মধ্যম পুরুষ",
@@ -978,7 +978,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "রবীন্দ্রনাথ ঠাকুরের প্রথম কাব্যগ্রন্থের নাম কী?**",
+    "questionText": "রবীন্দ্রনাথ ঠাকুরের প্রথম কাব্যগ্রন্থের নাম কী?",
     "options": [
       "গীতাগুলি",
       "সোনার তরী",
@@ -997,7 +997,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'অপরিচিতা' গল্পটি কার জবানীতে লেখা?**",
+    "questionText": "'অপরিচিতা' গল্পটি কার জবানীতে লেখা?",
     "options": [
       "উত্তম পুরুষের",
       "মধ্যম পুরুষের",
@@ -1016,7 +1016,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'অপরিচিতা' গল্পে উল্লিখিত 'ফল্গু’ নদীর বৈশিষ্ট্য কী?**",
+    "questionText": "'অপরিচিতা' গল্পে উল্লিখিত 'ফল্গু’ নদীর বৈশিষ্ট্য কী?",
     "options": [
       "অন্তঃসলিলা",
       "খরস্রোতা",
@@ -1054,7 +1054,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'অপরিচিতা' গল্পে আসর জমাতে অদ্বিতীয় কে?**",
+    "questionText": "'অপরিচিতা' গল্পে আসর জমাতে অদ্বিতীয় কে?",
     "options": [
       "অনুপম",
       "কল্যানী",
@@ -1073,7 +1073,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "অনুপমের বাবার প্রথম অবকাশ ছিল কোনটি?**",
+    "questionText": "অনুপমের বাবার প্রথম অবকাশ ছিল কোনটি?",
     "options": [
       "তীর্থযাত্রা",
       "চাকুরী থেকে অবসর",
@@ -1092,7 +1092,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "“এ জীবনটা না দৈর্ঘ্যের হিসাবে বড়, না গুণের হিসাবে।”- কথাটি দ্বারা কী বোঝানো হয়েছে?**",
+    "questionText": "“এ জীবনটা না দৈর্ঘ্যের হিসাবে বড়, না গুণের হিসাবে।”- কথাটি দ্বারা কী বোঝানো হয়েছে?",
     "options": [
       "জীবনটা তুচ্ছ",
       "জীবনটা অসাধারণ",
@@ -1111,7 +1111,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "‘অপরিচিতা' গল্পে সরস রসনার গুণ আছে কার?**",
+    "questionText": "‘অপরিচিতা' গল্পে সরস রসনার গুণ আছে কার?",
     "options": [
       "অপরিচিতার",
       "অনুপমের",
@@ -1149,7 +1149,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "“সে নিজের চারদিকের সকলের চেয়ে অধিক রজনীগন্ধার শুভ্র মঞ্জরির মতো সরল বৃন্তটির উপরে দাঁড়াইয়া, যে গাছে ফুটিয়াছে সেই গাছকে সে একেবারে অতিক্রম করিয়া উঠিয়াছে” \\~ কে?**",
+    "questionText": "“সে নিজের চারদিকের সকলের চেয়ে অধিক রজনীগন্ধার শুভ্র মঞ্জরির মতো সরল বৃন্তটির উপরে দাঁড়াইয়া, যে গাছে ফুটিয়াছে সেই গাছকে সে একেবারে অতিক্রম করিয়া উঠিয়াছে” \\~ কে?",
     "options": [
       "বিলাসী",
       "আহ্লাদি",
@@ -1168,7 +1168,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "\"অপরিচিতা\" গল্পের শীর্ষ মুহূর্ত (গ্রন্থিবন্ধন) কোনটি?**",
+    "questionText": "\"অপরিচিতা\" গল্পের শীর্ষ মুহূর্ত (গ্রন্থিবন্ধন) কোনটি?",
     "options": [
       "শম্ভুনাথ সেনের কন্যা সম্প্রদানে অসম্মতির ক্ষণ",
       "ট্রেনে কল্যাণীর সাক্ষাৎলাভ মুহূর্ত",
@@ -1187,7 +1187,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'অপরিচিতা' গল্পে কল্যাণীর বিয়ে না করার সিদ্ধান্তের কারণ কী ছিলো?**",
+    "questionText": "'অপরিচিতা' গল্পে কল্যাণীর বিয়ে না করার সিদ্ধান্তের কারণ কী ছিলো?",
     "options": [
       "লোকলজ্জা",
       "পিতৃ আদেশ",
@@ -1206,7 +1206,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'ঠাট্টার সম্পর্কটাকে স্থায়ী করিবার ইচ্ছা আমার নাই'- এই উক্তিটিতে কী প্রকাশ পেয়েছে?**",
+    "questionText": "'ঠাট্টার সম্পর্কটাকে স্থায়ী করিবার ইচ্ছা আমার নাই'- এই উক্তিটিতে কী প্রকাশ পেয়েছে?",
     "options": [
       "বলিষ্ঠতা",
       "দুর্বলতা",
@@ -1225,7 +1225,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "“যে গাছে সে ফুটিয়াছে সেই গাছকে সে একেবারে অতিক্রম করিয়া উঠিয়াছে।”- এই বর্ণনায় কল্যাণীর কোন বিশেষ দিকের কথা বলা হয়েছে?**",
+    "questionText": "“যে গাছে সে ফুটিয়াছে সেই গাছকে সে একেবারে অতিক্রম করিয়া উঠিয়াছে।”- এই বর্ণনায় কল্যাণীর কোন বিশেষ দিকের কথা বলা হয়েছে?",
     "options": [
       "সাজসজ্জা",
       "সৌন্দর্য",
@@ -1244,7 +1244,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'অপরিচিতা' গল্পে গল্প বলায় পটু কে?**",
+    "questionText": "'অপরিচিতা' গল্পে গল্প বলায় পটু কে?",
     "options": [
       "অনুপম",
       "বিনুদা",
@@ -1263,7 +1263,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'অপরিচিতা' গল্পে 'কল্যাণী' বিয়েতে কোন রঙের শাড়ি পরেছে বলে অনুপম কল্পনা করে?**",
+    "questionText": "'অপরিচিতা' গল্পে 'কল্যাণী' বিয়েতে কোন রঙের শাড়ি পরেছে বলে অনুপম কল্পনা করে?",
     "options": [
       "হলুদ",
       "লাল",
@@ -1301,7 +1301,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'অপরিচিতা' গল্পে বিয়ের অনুষ্ঠানে কন্যার গহনা মাপার মধ্য দিয়ে মামার কোন মনোভাব প্রকাশ পেয়েছে?**",
+    "questionText": "'অপরিচিতা' গল্পে বিয়ের অনুষ্ঠানে কন্যার গহনা মাপার মধ্য দিয়ে মামার কোন মনোভাব প্রকাশ পেয়েছে?",
     "options": [
       "কপটতা",
       "অপমান",
@@ -1320,7 +1320,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'অপরিচিতা' গল্পে রেলকর্মচারী কতটি টিকিট বেঞ্চে ঝুলিয়েছিল?**",
+    "questionText": "'অপরিচিতা' গল্পে রেলকর্মচারী কতটি টিকিট বেঞ্চে ঝুলিয়েছিল?",
     "options": [
       "একটি",
       "তিনটি",
@@ -1339,7 +1339,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'অপরিচিতা' গল্পের কথকের নাম কী?**",
+    "questionText": "'অপরিচিতা' গল্পের কথকের নাম কী?",
     "options": [
       "অনুপম",
       "কল্যাণী",
@@ -1358,7 +1358,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "কে অনুপমকে শিমুল ফুলের সাথে তুলনা করতেন?**",
+    "questionText": "কে অনুপমকে শিমুল ফুলের সাথে তুলনা করতেন?",
     "options": [
       "মামা",
       "বিনুদাদা",
@@ -1377,7 +1377,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "অনুপমের মামা সাথে করে সেকরা নিয়ে যাওয়ার কারণ**",
+    "questionText": "অনুপমের মামা সাথে করে সেকরা নিয়ে যাওয়ার কারণ",
     "options": [
       "মায়ের অনুরোধ",
       "লোকবল বৃদ্ধি",
@@ -1396,7 +1396,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'তবে চলুন আপনাদের গাড়ি বলিয়া দিই' উক্তিটিতে প্রকাশ পেয়েছে শম্ভুনাথ বাবুর-**",
+    "questionText": "'তবে চলুন আপনাদের গাড়ি বলিয়া দিই' উক্তিটিতে প্রকাশ পেয়েছে শম্ভুনাথ বাবুর-",
     "options": [
       "ভদ্রতা",
       "দায়িত্ব",
@@ -1415,7 +1415,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "কল্যাণীকে বিয়ে না দেওয়ার কারণ কী?**",
+    "questionText": "কল্যাণীকে বিয়ে না দেওয়ার কারণ কী?",
     "options": [
       "অভিমান",
       "আত্মসম্মানবোধ",
@@ -1434,7 +1434,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "“তিনি কোনোমতেই কারো কাছে ঠকিবেন না।” – ‘তিনি’ বলতে ‘অপরিচিতা’ গল্পে কাকে বোঝানো হয়েছে?**",
+    "questionText": "“তিনি কোনোমতেই কারো কাছে ঠকিবেন না।” – ‘তিনি’ বলতে ‘অপরিচিতা’ গল্পে কাকে বোঝানো হয়েছে?",
     "options": [
       "মামা",
       "শম্ভুনাথ",
@@ -1453,7 +1453,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "রবীন্দ্রনাথ ঠাকুর কত খ্রিষ্টাব্দে জন্মগ্রহণ করেন?**",
+    "questionText": "রবীন্দ্রনাথ ঠাকুর কত খ্রিষ্টাব্দে জন্মগ্রহণ করেন?",
     "options": [
       "১৮৩৮",
       "১৮৪১",
@@ -1472,7 +1472,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "আসর জমাতে অদ্বিতীয় কে?**",
+    "questionText": "আসর জমাতে অদ্বিতীয় কে?",
     "options": [
       "অনুপম",
       "কল্যাণী",
@@ -1491,7 +1491,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "শ্বশুরের সামনে অনুপমের মাথা হেঁট করে রাখার কারণ কী?**",
+    "questionText": "শ্বশুরের সামনে অনুপমের মাথা হেঁট করে রাখার কারণ কী?",
     "options": [
       "শ্বশুরের ব্যবহারে",
       "লজ্জায়",
@@ -1548,7 +1548,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "'কলিকাতার বাহিরে বাকি যে পৃথিবীটা আছে সমস্তটাকেই মামা আন্ডামান দ্বীপের অন্তর্গত বলিয়া জানেন।\"- 'অপরিচিতা' গল্পের এ উক্তিতে মামার চরিত্রের যে বৈশিষ্ট্য ফুটে উঠেছে তা হলো-**",
+    "questionText": "'কলিকাতার বাহিরে বাকি যে পৃথিবীটা আছে সমস্তটাকেই মামা আন্ডামান দ্বীপের অন্তর্গত বলিয়া জানেন।\"- 'অপরিচিতা' গল্পের এ উক্তিতে মামার চরিত্রের যে বৈশিষ্ট্য ফুটে উঠেছে তা হলো-",
     "options": [
       "ধর্মনিষ্ঠা",
       "দেশপ্রেম",
@@ -1605,7 +1605,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "রবীন্দ্রনাথ ঠাকুর কত সালে সাহিত্যে নোবেল পুরস্কার লাভ করেন?**",
+    "questionText": "রবীন্দ্রনাথ ঠাকুর কত সালে সাহিত্যে নোবেল পুরস্কার লাভ করেন?",
     "options": [
       "১৯০৭",
       "১৯১৩",
@@ -1624,7 +1624,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "paperNumber": 1,
     "chapterId": "ban-1-1",
     "type": "MCQ",
-    "questionText": "কোন ঘটনায় অনুপমের মন 'পুলকের আবেশে' ভরে গিয়েছিল?**",
+    "questionText": "কোন ঘটনায় অনুপমের মন 'পুলকের আবেশে' ভরে গিয়েছিল?",
     "options": [
       "বিনুদা কর্তৃক মেয়ে পছন্দ হওয়া",
       "বিবাহের দিন-ক্ষণ ধার্য হওয়া",
