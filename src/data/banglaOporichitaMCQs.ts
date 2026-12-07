@@ -1921,5 +1921,347 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "difficulty": "Easy",
     "origin": "Model Question",
     "verificationStatus": "Needs Review"
+  },
+  {
+    "id": "ban1-oporichita-102",
+    "subjectId": "ban",
+    "paperNumber": 1,
+    "chapterId": "ban-1-1",
+    "type": "MCQ",
+    "questionText": "উদ্দীপক (য. বো. ২৩): 'ঘরেতে এলো না সে তো মনে তার নিত্য আসা যাওয়া পরনে ঢাকাই শাড়ি, কপালে সিঁদুর।'\nপ্রশ্ন: উদ্দীপকের চরিত্রটি 'অপরিচিতা' গল্পের কাকে প্রতিনিধিত্ব করে?",
+    "options": [
+      "হরিশ",
+      "শম্ভুনাথ",
+      "কল্যাণী",
+      "বিনু"
+    ],
+    "correctOptionIndex": 2,
+    "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: গ।",
+    "difficulty": "Easy",
+    "origin": "Board Question (য. বো. ২৩)",
+    "verificationStatus": "Needs Review"
+  },
+  {
+    "id": "ban1-oporichita-103",
+    "subjectId": "ban",
+    "paperNumber": 1,
+    "chapterId": "ban-1-1",
+    "type": "MCQ",
+    "questionText": "উদ্দীপক (য. বো. ২৩): 'ঘরেতে এলো না সে তো মনে তার নিত্য আসা যাওয়া পরনে ঢাকাই শাড়ি, কপালে সিঁদুর।'\nপ্রশ্ন: উদ্দীপকে 'অপরিচিতা' গল্পের যে দিকটি প্রকাশিত হয়েছে—",
+    "options": [
+      "অপ্রাপ্তির বেদনা",
+      "মানবিক বিপর্যয়",
+      "সামাজিক বৈষম্য",
+      "বিরহকাতরতা"
+    ],
+    "correctOptionIndex": 0,
+    "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: ক।",
+    "difficulty": "Easy",
+    "origin": "Board Question (য. বো. ২৩)",
+    "verificationStatus": "Needs Review"
+  },
+  {
+    "id": "ban1-oporichita-104",
+    "subjectId": "ban",
+    "paperNumber": 1,
+    "chapterId": "ban-1-1",
+    "type": "MCQ",
+    "questionText": "উদ্দীপক (কু. বো. ২৩): যৌতুক একটি সামাজিক ব্যাধি। এর মূল উৎপাটনে তরুণদের এগিয়ে আসতে হবে। পাশাপাশি নারীশিক্ষার ব্যাপক উন্নতি ঘটাতে হবে।\nপ্রশ্ন: উদ্দীপকের 'তরুণদের এগিয়ে আসতে হবে' বাক্যটি 'অপরিচিতা' গল্পের ক্ষেত্রে কোন চরিত্রের জন্য উপদেশমূলক?",
+    "options": [
+      "শম্ভুনাথ",
+      "হরিশ",
+      "অনুপম",
+      "মামা"
+    ],
+    "correctOptionIndex": 2,
+    "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: গ।",
+    "difficulty": "Easy",
+    "origin": "Board Question (কু. বো. ২৩)",
+    "verificationStatus": "Needs Review"
+  },
+  {
+    "id": "ban1-oporichita-105",
+    "subjectId": "ban",
+    "paperNumber": 1,
+    "chapterId": "ban-1-1",
+    "type": "MCQ",
+    "questionText": "উদ্দীপক (কু. বো. ২৩): যৌতুক একটি সামাজিক ব্যাধি। এর মূল উৎপাটনে তরুণদের এগিয়ে আসতে হবে। পাশাপাশি নারীশিক্ষার ব্যাপক উন্নতি ঘটাতে হবে।\nপ্রশ্ন: উদ্দীপকের সামাজিক ব্যাধি 'অপরিচিতা' গল্পের কোন চরিত্রের মাধ্যমে ফুটে উঠেছে?",
+    "options": [
+      "শম্ভুনাথ",
+      "হরিশ",
+      "মামা",
+      "বিনু"
+    ],
+    "correctOptionIndex": 2,
+    "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: গ।",
+    "difficulty": "Easy",
+    "origin": "Board Question (কু. বো. ২৩)",
+    "verificationStatus": "Needs Review"
+  },
+  {
+    "id": "ban1-oporichita-106",
+    "subjectId": "ban",
+    "paperNumber": 1,
+    "chapterId": "ban-1-1",
+    "type": "MCQ",
+    "questionText": "উদ্দীপক (ব. বো. ২৩): জ্বালিয়ে রেখেছি মনের প্রদীপ আমার ভুলেভরা বাগানে তোমার ছোঁয়ায় ফুটুক ফুল, সান্ত্বনার আঙুলে দেখ পরগাছা আমারে।\nপ্রশ্ন: উদ্দীপকে অনুপম চরিত্রের কোনটি রয়েছে?",
+    "options": [
+      "সৌন্দর্যপ্রীতি",
+      "দোলাচলতা",
+      "ভালোবাসা",
+      "বিরহ-বেদনা"
+    ],
+    "correctOptionIndex": 3,
+    "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: ঘ।",
+    "difficulty": "Easy",
+    "origin": "Board Question (ব. বো. ২৩)",
+    "verificationStatus": "Needs Review"
+  },
+  {
+    "id": "ban1-oporichita-107",
+    "subjectId": "ban",
+    "paperNumber": 1,
+    "chapterId": "ban-1-1",
+    "type": "MCQ",
+    "questionText": "উদ্দীপক (ব. বো. ২৩): জ্বালিয়ে রেখেছি মনের প্রদীপ আমার ভুলেভরা বাগানে তোমার ছোঁয়ায় ফুটুক ফুল, সান্ত্বনার আঙুলে দেখ পরগাছা আমারে।\nপ্রশ্ন: উদ্দীপকে 'অপরিচিতা' গল্পের ন্যায় প্রকাশিত হয়েছে— i. অনুশোচনা ii. অহমিকা iii. অনুনয় নিচের কোনটি সঠিক?",
+    "options": [
+      "i ও ii",
+      "i ও iii",
+      "ii ও iii",
+      "i, ii ও iii"
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: খ।",
+    "difficulty": "Easy",
+    "origin": "Board Question (ব. বো. ২৩)",
+    "verificationStatus": "Needs Review"
+  },
+  {
+    "id": "ban1-oporichita-108",
+    "subjectId": "ban",
+    "paperNumber": 1,
+    "chapterId": "ban-1-1",
+    "type": "MCQ",
+    "questionText": "উদ্দীপক (দি. বো. ২৩): যৌতুকের বিষয়টি মীমাংসা না হওয়ায় বিয়ে ভেঙে যাওয়ার উপক্রম হলে পলাশ তার বাবাকে ডেকে বললো, \"বিয়ে করতে এসেছি, বউ নিয়েই বাড়ি যাব। দেনা-পাওনার ধার আমি ধারি না।\"\nপ্রশ্ন: উদ্দীপকের পলাশের সাথে 'অপরিচিতা' গল্পের কোন চরিত্রের বৈপরীত্য রয়েছে?",
+    "options": [
+      "হরিশ",
+      "বিনু দাদা",
+      "মামা",
+      "অনুপম"
+    ],
+    "correctOptionIndex": 3,
+    "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: ঘ।",
+    "difficulty": "Easy",
+    "origin": "Board Question (দি. বো. ২৩)",
+    "verificationStatus": "Needs Review"
+  },
+  {
+    "id": "ban1-oporichita-109",
+    "subjectId": "ban",
+    "paperNumber": 1,
+    "chapterId": "ban-1-1",
+    "type": "MCQ",
+    "questionText": "উদ্দীপক (দি. বো. ২৩): যৌতুকের বিষয়টি মীমাংসা না হওয়ায় বিয়ে ভেঙে যাওয়ার উপক্রম হলে পলাশ তার বাবাকে ডেকে বললো, \"বিয়ে করতে এসেছি, বউ নিয়েই বাড়ি যাব। দেনা-পাওনার ধার আমি ধারি না।\"\nপ্রশ্ন: উদ্দীপকে বর্ণিত কোন কোন বিষয় 'অপরিচিতা' গল্পে অনুপস্থিত? i. প্রতিবাদ ii. ব্যক্তিত্ব iii. অবাধ্যতা নিচের কোনটি সঠিক?",
+    "options": [
+      "i ও ii",
+      "ii ও iii",
+      "i ও iii",
+      "i, ii ও iii"
+    ],
+    "correctOptionIndex": 3,
+    "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: ঘ।",
+    "difficulty": "Easy",
+    "origin": "Board Question (দি. বো. ২৩)",
+    "verificationStatus": "Needs Review"
+  },
+  {
+    "id": "ban1-oporichita-110",
+    "subjectId": "ban",
+    "paperNumber": 1,
+    "chapterId": "ban-1-1",
+    "type": "MCQ",
+    "questionText": "উদ্দীপক (সি. বো. ২২): শাকিল সাহেব শিক্ষিত মানুষ। তার আত্মসম্মানবোধ প্রখর। মেয়ে শিরিনের বিয়েতে নিজের অনিচ্ছা সত্ত্বেও সাধ্যানুসারে বরপক্ষের যৌতুকের দাবি পূরণ করতে রাজি হন। কিন্তু উচ্চশিক্ষিত শিরিন যৌতুকে অসম্মতি জানিয়ে এ বিয়ে প্রত্যাখ্যান করে।\nপ্রশ্ন: উদ্দীপকের শাকিল সাহেব ‘অপরিচিতা' গল্পের কার সাথে তুলনীয়?",
+    "options": [
+      "অনুপমের মামা",
+      "অনুপমের মা",
+      "শম্ভুনাথ বাবু",
+      "হরিশ"
+    ],
+    "correctOptionIndex": 2,
+    "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: গ।",
+    "difficulty": "Easy",
+    "origin": "Board Question (সি. বো. ২২)",
+    "verificationStatus": "Needs Review"
+  },
+  {
+    "id": "ban1-oporichita-111",
+    "subjectId": "ban",
+    "paperNumber": 1,
+    "chapterId": "ban-1-1",
+    "type": "MCQ",
+    "questionText": "উদ্দীপক (সি. বো. ২২): শাকিল সাহেব শিক্ষিত মানুষ। তার আত্মসম্মানবোধ প্রখর। মেয়ে শিরিনের বিয়েতে নিজের অনিচ্ছা সত্ত্বেও সাধ্যানুসারে বরপক্ষের যৌতুকের দাবি পূরণ করতে রাজি হন। কিন্তু উচ্চশিক্ষিত শিরিন যৌতুকে অসম্মতি জানিয়ে এ বিয়ে প্রত্যাখ্যান করে।\nপ্রশ্ন: শিরিনের সাথে কল্যাণীর মিল কোথায়? i. উভয়ই শিক্ষিত ii. ব্যক্তিত্বসম্পন্ন iii. বাবার আজ্ঞাবাহী নিচের কোনটি সঠিক?",
+    "options": [
+      "i ও ii",
+      "ii ও iii",
+      "i ও iii",
+      "i, ii ও iii"
+    ],
+    "correctOptionIndex": 0,
+    "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: ক।",
+    "difficulty": "Easy",
+    "origin": "Board Question (সি. বো. ২২)",
+    "verificationStatus": "Needs Review"
+  },
+  {
+    "id": "ban1-oporichita-112",
+    "subjectId": "ban",
+    "paperNumber": 1,
+    "chapterId": "ban-1-1",
+    "type": "MCQ",
+    "questionText": "উদ্দীপক (ব. বো. ১৯): শাওনের বিয়ে চূড়ান্ত হয় অন্যার সাথে। যৌতুকের দাবি পূরণ না হওয়ায় মোতালেব সাহেব ছেলের বিয়ে ভেঙে দিতে চান। বাবার অন্যায় আবদার শাওন মানতে নারাজ। সে যুক্তি দিয়ে বাবাকে বুঝিয়ে যৌতুক না নিয়েই অন্যাকে বিয়ে করে।\nপ্রশ্ন: মোতালেব সাহেব 'অপরিচিতা' গল্পের কোন চরিত্রের ইঙ্গিতবহ?",
+    "options": [
+      "হরিশ",
+      "বিনুদা",
+      "মামা",
+      "শম্ভুনাথ"
+    ],
+    "correctOptionIndex": 2,
+    "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: গ।",
+    "difficulty": "Easy",
+    "origin": "Board Question (ব. বো. ১৯)",
+    "verificationStatus": "Needs Review"
+  },
+  {
+    "id": "ban1-oporichita-113",
+    "subjectId": "ban",
+    "paperNumber": 1,
+    "chapterId": "ban-1-1",
+    "type": "MCQ",
+    "questionText": "উদ্দীপক (ব. বো. ১৯): শাওনের বিয়ে চূড়ান্ত হয় অন্যার সাথে। যৌতুকের দাবি পূরণ না হওয়ায় মোতালেব সাহেব ছেলের বিয়ে ভেঙে দিতে চান। বাবার অন্যায় আবদার শাওন মানতে নারাজ। সে যুক্তি দিয়ে বাবাকে বুঝিয়ে যৌতুক না নিয়েই অন্যাকে বিয়ে করে।\nপ্রশ্ন: শাওনের কোন কোন বৈশিষ্ট্য অনুপমের মধ্যে থাকলে অনুপমের বিয়েটা টিকে যেত? i. সাহসিকতা ii. ব্যক্তিত্ব iii. গভীর ভালোবাসা নিচের কোনটি সঠিক?",
+    "options": [
+      "i ও ii",
+      "i ও iii",
+      "ii ও iii",
+      "i, ii ও iii"
+    ],
+    "correctOptionIndex": 0,
+    "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: ক।",
+    "difficulty": "Easy",
+    "origin": "Board Question (ব. বো. ১৯)",
+    "verificationStatus": "Needs Review"
+  },
+  {
+    "id": "ban1-oporichita-114",
+    "subjectId": "ban",
+    "paperNumber": 1,
+    "chapterId": "ban-1-1",
+    "type": "MCQ",
+    "questionText": "উদ্দীপক (ঢা. বো. ১৭): বাবার মোটা টাকার যৌতুকের দাবির কারণে সবুজের বিয়ে ভেঙ্গে যেতে বসল। পিতার অনুগত সন্তান হওয়া সত্ত্বেও সবুজ শেষ পর্যন্ত বিনা যৌতুকে রথীকে বিয়ে করে আনল।\nপ্রশ্ন: উদ্দীপকের সবুজের বাবার আচরণ 'অপরিচিতা' গল্পের কোন চরিত্রকে স্মরণ করায়?",
+    "options": [
+      "মা",
+      "মামা",
+      "শম্ভুনাথ",
+      "উকিল"
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: খ।",
+    "difficulty": "Easy",
+    "origin": "Board Question (ঢা. বো. ১৭)",
+    "verificationStatus": "Needs Review"
+  },
+  {
+    "id": "ban1-oporichita-115",
+    "subjectId": "ban",
+    "paperNumber": 1,
+    "chapterId": "ban-1-1",
+    "type": "MCQ",
+    "questionText": "উদ্দীপক (ঢা. বো. ১৭): বাবার মোটা টাকার যৌতুকের দাবির কারণে সবুজের বিয়ে ভেঙ্গে যেতে বসল। পিতার অনুগত সন্তান হওয়া সত্ত্বেও সবুজ শেষ পর্যন্ত বিনা যৌতুকে রথীকে বিয়ে করে আনল।\nপ্রশ্ন: উদ্দীপকের সবুজের কোন বৈশিষ্ট্য 'অপরিচিতা' গল্পের অনুপমের চরিত্রে থাকলে বিয়ে ভাঙত না?",
+    "options": [
+      "দৃঢ়তা",
+      "বলিষ্ঠতা",
+      "সাহসিকতা",
+      "ব্যক্তিত্ববোধ"
+    ],
+    "correctOptionIndex": 3,
+    "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: ঘ।",
+    "difficulty": "Easy",
+    "origin": "Board Question (ঢা. বো. ১৭)",
+    "verificationStatus": "Needs Review"
+  },
+  {
+    "id": "ban1-oporichita-116",
+    "subjectId": "ban",
+    "paperNumber": 1,
+    "chapterId": "ban-1-1",
+    "type": "MCQ",
+    "questionText": "উদ্দীপক (কু. বো. ১৭): একদল শ্রমজীবী নারী-পুরুষ লঞ্চে করে গ্রামে যাচ্ছিল ঈদের ছুটিতে। বিত্তবান মোহিত সাহেব স্ত্রী-সন্তান এবং আত্মীয়-পরিজন নিয়ে লঞ্চে উঠলে লঞ্চকর্মীরা শ্রমজীবীদের সিটগুলো ছেড়ে দিতে বলে। অনেকেই ছেড়ে দিলেও প্রতিবাদ জানিয়ে নিজের সিটে দৃঢ়ভাবে বসে থাকে গৃহকর্মী হালিমা।\nপ্রশ্ন: উদ্দীপকের হালিমা 'অপরিচিতা' গল্পের কাকে প্রতিনিধিত্ব করে?",
+    "options": [
+      "উকিল",
+      "কল্যাণী",
+      "অনুপম",
+      "শম্ভুনাথ"
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: খ।",
+    "difficulty": "Easy",
+    "origin": "Board Question (কু. বো. ১৭)",
+    "verificationStatus": "Needs Review"
+  },
+  {
+    "id": "ban1-oporichita-117",
+    "subjectId": "ban",
+    "paperNumber": 1,
+    "chapterId": "ban-1-1",
+    "type": "MCQ",
+    "questionText": "উদ্দীপক (কু. বো. ১৭): একদল শ্রমজীবী নারী-পুরুষ লঞ্চে করে গ্রামে যাচ্ছিল ঈদের ছুটিতে। বিত্তবান মোহিত সাহেব স্ত্রী-সন্তান এবং আত্মীয়-পরিজন নিয়ে লঞ্চে উঠলে লঞ্চকর্মীরা শ্রমজীবীদের সিটগুলো ছেড়ে দিতে বলে। অনেকেই ছেড়ে দিলেও প্রতিবাদ জানিয়ে নিজের সিটে দৃঢ়ভাবে বসে থাকে গৃহকর্মী হালিমা।\nপ্রশ্ন: উদ্দীপকে উঠে আসা 'অপরিচিতা' গল্পের প্রসঙ্গ হলো— i. প্রতিবাদ ii. শ্রেণিবৈষম্য iii. ধর্মীয় উৎসব যাত্রা নিচের কোনটি সঠিক?",
+    "options": [
+      "i ও ii",
+      "i ও iii",
+      "ii ও iii",
+      "i, ii ও iii"
+    ],
+    "correctOptionIndex": 0,
+    "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: ক।",
+    "difficulty": "Easy",
+    "origin": "Board Question (কু. বো. ১৭)",
+    "verificationStatus": "Needs Review"
+  },
+  {
+    "id": "ban1-oporichita-118",
+    "subjectId": "ban",
+    "paperNumber": 1,
+    "chapterId": "ban-1-1",
+    "type": "MCQ",
+    "questionText": "উদ্দীপক (দি. বো. ১৭): রামসুন্দর বাবু বনেদি ঘর পেয়ে মেয়ে বিয়ে দিতে উদ্যত হয়। এক্ষেত্রে সে বরপক্ষ থেকে দাবিকৃত দেনা-পাওনা চুকিয়ে দিয়ে মহা সাড়ম্বরে মেয়ের বিয়ে সম্পন্ন করে।\nপ্রশ্ন: উদ্দীপকের রামসুন্দর বাবুর সাথে 'অপরিচিতা' গল্পের কোন চরিত্রের বৈসাদৃশ্য রয়েছে?",
+    "options": [
+      "হরিশ",
+      "শম্ভুনাথ",
+      "বিনু",
+      "মামা"
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: খ।",
+    "difficulty": "Easy",
+    "origin": "Board Question (দি. বো. ১৭)",
+    "verificationStatus": "Needs Review"
+  },
+  {
+    "id": "ban1-oporichita-119",
+    "subjectId": "ban",
+    "paperNumber": 1,
+    "chapterId": "ban-1-1",
+    "type": "MCQ",
+    "questionText": "উদ্দীপক (দি. বো. ১৭): রামসুন্দর বাবু বনেদি ঘর পেয়ে মেয়ে বিয়ে দিতে উদ্যত হয়। এক্ষেত্রে সে বরপক্ষ থেকে দাবিকৃত দেনা-পাওনা চুকিয়ে দিয়ে মহা সাড়ম্বরে মেয়ের বিয়ে সম্পন্ন করে।\nপ্রশ্ন: উদ্দীপকে ও 'অপরিচিতা' গল্পে ফুটে উঠেছে— i. কুসংস্কার ii. যৌতুকপ্রথা iii. প্রতিবাদী চেতনা নিচের কোনটি সঠিক?",
+    "options": [
+      "i ও ii",
+      "i ও iii",
+      "ii ও iii",
+      "i, ii ও iii"
+    ],
+    "correctOptionIndex": 2,
+    "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: গ।",
+    "difficulty": "Easy",
+    "origin": "Board Question (দি. বো. ১৭)",
+    "verificationStatus": "Needs Review"
   }
 ];
