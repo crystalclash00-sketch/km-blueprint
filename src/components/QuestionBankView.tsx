@@ -268,6 +268,7 @@ export const QuestionBankView: React.FC = () => {
   const [activeTabMode, setActiveTabMode] = useState<'mcq' | 'cq'>(activePage === 'cq_practice' ? 'cq' : 'mcq');
   const [filterSource, setFilterSource] = useState<'all' | 'board' | 'varsity' | 'km'>('all');
   const [searchQuery, setSearchQuery] = useState('');
+  const [expandedAnswers, setExpandedAnswers] = useState<Record<string, boolean>>({});
   const [expandedSolutions, setExpandedSolutions] = useState<Record<string, boolean>>({});
   const [expandedCqs, setExpandedCqs] = useState<Record<string, boolean>>({ 'cq-phy-1': true });
 
@@ -510,6 +511,7 @@ export const QuestionBankView: React.FC = () => {
         <div className="space-y-4">
           {filteredMcqs.length > 0 ? (
             filteredMcqs.map((q, idx) => {
+              const isAnswerVisible = !!expandedAnswers[q.id];
               const isExpanded = !!expandedSolutions[q.id];
               return (
                 <div
@@ -554,7 +556,7 @@ export const QuestionBankView: React.FC = () => {
                           <div
                             key={oIdx}
                             className={`p-3 rounded-2xl border text-xs sm:text-sm font-medium transition ${
-                              isExpanded && isCorrect
+                              isAnswerVisible && isCorrect
                                 ? 'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-400 font-bold text-emerald-800 dark:text-emerald-300'
                                 : 'bg-slate-50 dark:bg-slate-800/40 border-slate-200 dark:border-slate-800 text-slate-800 dark:text-slate-200'
                             }`}
@@ -569,29 +571,43 @@ export const QuestionBankView: React.FC = () => {
                     </div>
                   )}
 
-                  {/* Toggle Solution Action */}
-                  <div className="pt-2 flex items-center justify-between border-t border-slate-100 dark:border-slate-800">
-                    <button
-                      onClick={() => toggleSolution(q.id)}
-                      className="text-xs font-bold text-blue-600 dark:text-blue-400 hover:underline flex items-center gap-1"
-                    >
-                      <span>{isExpanded ? 'ব্যাখ্যা লুকান' : 'সঠিক উত্তর ও বিস্তারিত সমাধান দেখুন'}</span>
-                      {isExpanded ? <ChevronDown className="w-3.5 h-3.5" /> : <ChevronRight className="w-3.5 h-3.5" />}
-                    </button>
+                  {/* Separate answer and explanation controls */}
+                  <div className="pt-2 flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 dark:border-slate-800">
+                    <div className="flex flex-wrap items-center gap-4">
+                      <button
+                        onClick={() => setExpandedAnswers(prev => ({ ...prev, [q.id]: !prev[q.id] }))}
+                        className="text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:underline flex items-center gap-1"
+                      >
+                        <span>{isAnswerVisible ? 'উত্তর লুকান' : 'শুধু উত্তর দেখুন'}</span>
+                        {isAnswerVisible ? <ChevronDown className="w-3.5 h-3.5" /> : <ChevronRight className="w-3.5 h-3.5" />}
+                      </button>
+                      <button
+                        onClick={() => toggleSolution(q.id)}
+                        className="text-xs font-bold text-blue-600 dark:text-blue-400 hover:underline flex items-center gap-1"
+                      >
+                        <span>{isExpanded ? 'ব্যাখ্যা লুকান' : 'ব্যাখ্যা দেখুন'}</span>
+                        {isExpanded ? <ChevronDown className="w-3.5 h-3.5" /> : <ChevronRight className="w-3.5 h-3.5" />}
+                      </button>
+                    </div>
                     <span className="text-[11px] text-slate-400 font-mono">
                       {q.origin}
                     </span>
                   </div>
 
+                  {isAnswerVisible && (
+                    <div className="p-3 rounded-2xl bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-900 animate-fade-in text-xs">
+                      <span className="font-bold text-emerald-700 dark:text-emerald-300">
+                        ✓ সঠিক উত্তর: {q.options ? q.options[q.correctOptionIndex] : 'উত্তর যোগ করা হয়নি'}
+                      </span>
+                    </div>
+                  )}
+
                   {/* Expanded Solution & Why Incorrect Analysis */}
                   {isExpanded && (
                     <div className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 space-y-3 animate-fade-in text-xs">
                       <div>
-                        <span className="font-bold text-emerald-600 dark:text-emerald-400 block mb-1">
-                          ✓ সঠিক উত্তর: {q.options ? q.options[q.correctOptionIndex || 0] : ''}
-                        </span>
                         <p className="text-slate-700 dark:text-slate-300 leading-relaxed">
-                          <strong>মূল ব্যাখ্যা: </strong>{q.explanation}
+                          <strong>ব্যাখ্যা: </strong>{q.explanation || 'এই প্রশ্নের বিস্তারিত ব্যাখ্যা এখনো যোগ করা হয়নি।'}
                         </p>
                       </div>
 
