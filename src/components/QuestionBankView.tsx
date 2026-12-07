@@ -597,7 +597,7 @@ export const QuestionBankView: React.FC = () => {
                   {isAnswerVisible && (
                     <div className="p-3 rounded-2xl bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-900 animate-fade-in text-xs">
                       <span className="font-bold text-emerald-700 dark:text-emerald-300">
-                        ✓ সঠিক উত্তর: {q.options ? q.options[q.correctOptionIndex] : 'উত্তর যোগ করা হয়নি'}
+                        ✓ সঠিক উত্তর: {q.options && q.correctOptionIndex !== undefined ? q.options[q.correctOptionIndex] : 'উত্তর যোগ করা হয়নি'}
                       </span>
                     </div>
                   )}
