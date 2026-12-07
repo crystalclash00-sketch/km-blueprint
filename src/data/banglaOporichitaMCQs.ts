@@ -1938,7 +1938,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "correctOptionIndex": 2,
     "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: গ।",
     "difficulty": "Easy",
-    "origin": "Board Question (য. বো. ২৩)",
+    "origin": "Official Board Question",
     "verificationStatus": "Needs Review"
   },
   {
@@ -1957,7 +1957,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "correctOptionIndex": 0,
     "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: ক।",
     "difficulty": "Easy",
-    "origin": "Board Question (য. বো. ২৩)",
+    "origin": "Official Board Question",
     "verificationStatus": "Needs Review"
   },
   {
@@ -1976,7 +1976,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "correctOptionIndex": 2,
     "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: গ।",
     "difficulty": "Easy",
-    "origin": "Board Question (কু. বো. ২৩)",
+    "origin": "Official Board Question",
     "verificationStatus": "Needs Review"
   },
   {
@@ -1995,7 +1995,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "correctOptionIndex": 2,
     "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: গ।",
     "difficulty": "Easy",
-    "origin": "Board Question (কু. বো. ২৩)",
+    "origin": "Official Board Question",
     "verificationStatus": "Needs Review"
   },
   {
@@ -2014,7 +2014,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "correctOptionIndex": 3,
     "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: ঘ।",
     "difficulty": "Easy",
-    "origin": "Board Question (ব. বো. ২৩)",
+    "origin": "Official Board Question",
     "verificationStatus": "Needs Review"
   },
   {
@@ -2033,7 +2033,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "correctOptionIndex": 1,
     "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: খ।",
     "difficulty": "Easy",
-    "origin": "Board Question (ব. বো. ২৩)",
+    "origin": "Official Board Question",
     "verificationStatus": "Needs Review"
   },
   {
@@ -2052,7 +2052,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "correctOptionIndex": 3,
     "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: ঘ।",
     "difficulty": "Easy",
-    "origin": "Board Question (দি. বো. ২৩)",
+    "origin": "Official Board Question",
     "verificationStatus": "Needs Review"
   },
   {
@@ -2071,7 +2071,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "correctOptionIndex": 3,
     "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: ঘ।",
     "difficulty": "Easy",
-    "origin": "Board Question (দি. বো. ২৩)",
+    "origin": "Official Board Question",
     "verificationStatus": "Needs Review"
   },
   {
@@ -2090,7 +2090,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "correctOptionIndex": 2,
     "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: গ।",
     "difficulty": "Easy",
-    "origin": "Board Question (সি. বো. ২২)",
+    "origin": "Official Board Question",
     "verificationStatus": "Needs Review"
   },
   {
@@ -2109,7 +2109,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "correctOptionIndex": 0,
     "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: ক।",
     "difficulty": "Easy",
-    "origin": "Board Question (সি. বো. ২২)",
+    "origin": "Official Board Question",
     "verificationStatus": "Needs Review"
   },
   {
@@ -2128,7 +2128,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "correctOptionIndex": 2,
     "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: গ।",
     "difficulty": "Easy",
-    "origin": "Board Question (ব. বো. ১৯)",
+    "origin": "Official Board Question",
     "verificationStatus": "Needs Review"
   },
   {
@@ -2147,7 +2147,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "correctOptionIndex": 0,
     "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: ক।",
     "difficulty": "Easy",
-    "origin": "Board Question (ব. বো. ১৯)",
+    "origin": "Official Board Question",
     "verificationStatus": "Needs Review"
   },
   {
@@ -2166,7 +2166,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "correctOptionIndex": 1,
     "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: খ।",
     "difficulty": "Easy",
-    "origin": "Board Question (ঢা. বো. ১৭)",
+    "origin": "Official Board Question",
     "verificationStatus": "Needs Review"
   },
   {
@@ -2185,7 +2185,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "correctOptionIndex": 3,
     "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: ঘ।",
     "difficulty": "Easy",
-    "origin": "Board Question (ঢা. বো. ১৭)",
+    "origin": "Official Board Question",
     "verificationStatus": "Needs Review"
   },
   {
@@ -2204,7 +2204,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "correctOptionIndex": 1,
     "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: খ।",
     "difficulty": "Easy",
-    "origin": "Board Question (কু. বো. ১৭)",
+    "origin": "Official Board Question",
     "verificationStatus": "Needs Review"
   },
   {
@@ -2223,7 +2223,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "correctOptionIndex": 0,
     "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: ক।",
     "difficulty": "Easy",
-    "origin": "Board Question (কু. বো. ১৭)",
+    "origin": "Official Board Question",
     "verificationStatus": "Needs Review"
   },
   {
@@ -2242,7 +2242,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "correctOptionIndex": 1,
     "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: খ।",
     "difficulty": "Easy",
-    "origin": "Board Question (দি. বো. ১৭)",
+    "origin": "Official Board Question",
     "verificationStatus": "Needs Review"
   },
   {
@@ -2261,7 +2261,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "correctOptionIndex": 2,
     "explanation": "প্রদত্ত প্রশ্নে চিহ্নিত উত্তর: গ।",
     "difficulty": "Easy",
-    "origin": "Board Question (দি. বো. ১৭)",
+    "origin": "Official Board Question",
     "verificationStatus": "Needs Review"
   }
 ];
