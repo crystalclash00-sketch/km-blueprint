@@ -32,6 +32,7 @@ import {
 import { kmQuestionsList } from '../data/kmQuestionBank';
 import { banglaNabyaLekhokMCQs } from '../data/banglaNabyaLekhokMCQs';
 import { banglaOporichitaMCQs } from '../data/banglaOporichitaMCQs';
+import { banglaBilashiMCQs } from '../data/banglaBilashiMCQs';
 import { generateBlueprintResearch } from '../services/aiResearchService';
 import { supabase, isSupabaseConfigured } from '../lib/supabase';
 
@@ -683,7 +684,7 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
         invitations,
         generateNewInviteCode,
         curriculum: globalData.curriculum,
-        questionBank: [...kmQuestionsList.filter(q => q.id !== 'q-ban-1'), ...banglaNabyaLekhokMCQs, ...banglaOporichitaMCQs],
+        questionBank: [...kmQuestionsList.filter(q => q.id !== 'q-ban-1'), ...banglaNabyaLekhokMCQs, ...banglaOporichitaMCQs, ...banglaBilashiMCQs],
         researchItems: globalData.researchItems,
         hscConfig,
         hscCountdown,
