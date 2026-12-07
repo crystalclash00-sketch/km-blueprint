@@ -31,6 +31,9 @@ import {
 } from '../services/hscDateMonitor';
 import { kmQuestionsList } from '../data/kmQuestionBank';
 import { banglaNabyaLekhokMCQs } from '../data/banglaNabyaLekhokMCQs';
+import { banglaOporichitaMCQs } from '../data/banglaOporichitaMCQs';
+import { banglaBilashiMCQs } from '../data/banglaBilashiMCQs';
+import { banglaSahitteKhelaMCQs } from '../data/banglaSahitteKhelaMCQs';
 import { generateBlueprintResearch } from '../services/aiResearchService';
 import { supabase, isSupabaseConfigured } from '../lib/supabase';
 
@@ -682,7 +685,7 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
         invitations,
         generateNewInviteCode,
         curriculum: globalData.curriculum,
-        questionBank: [...kmQuestionsList, ...banglaNabyaLekhokMCQs],
+        questionBank: [...kmQuestionsList.filter(q => q.id !== 'q-ban-1'), ...banglaNabyaLekhokMCQs, ...banglaOporichitaMCQs, ...banglaBilashiMCQs, ...banglaSahitteKhelaMCQs],
         researchItems: globalData.researchItems,
         hscConfig,
         hscCountdown,

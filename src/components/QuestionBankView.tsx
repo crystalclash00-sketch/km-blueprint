@@ -253,6 +253,7 @@ export const QuestionBankView: React.FC = () => {
   const {
     curriculum,
     questionBank,
+    activePage,
     selectedSubjectId,
     setSelectedSubjectId,
     selectedPaperNumber,
@@ -264,10 +265,10 @@ export const QuestionBankView: React.FC = () => {
     studentData
   } = useApp();
 
-  const [activeTabMode, setActiveTabMode] = useState<'mcq' | 'cq'>('mcq');
+  const [activeTabMode, setActiveTabMode] = useState<'mcq' | 'cq'>(activePage === 'cq_practice' ? 'cq' : 'mcq');
   const [filterSource, setFilterSource] = useState<'all' | 'board' | 'varsity' | 'km'>('all');
   const [searchQuery, setSearchQuery] = useState('');
-  const [expandedSolutions, setExpandedSolutions] = useState<Record<string, boolean>>({});
+  const [expandedAnswers, setExpandedAnswers] = useState<Record<string, boolean>>({});
   const [expandedCqs, setExpandedCqs] = useState<Record<string, boolean>>({ 'cq-phy-1': true });
 
   // 1. Current Subject
@@ -287,10 +288,7 @@ export const QuestionBankView: React.FC = () => {
       // Paper match
       if (q.paperNumber !== currentPaper.paperNumber) return false;
       // Chapter match
-      if (currentChapter && q.chapterId && q.chapterId !== currentChapter.id) {
-        // Also allow matching if subject has few questions
-        // Keep chapter filter active if matching questions exist
-      }
+      if (currentChapter && q.chapterId !== currentChapter.id) return false;
 
       // Source filter
       if (filterSource === 'board' && q.origin !== 'Official Board Question') return false;
@@ -313,6 +311,7 @@ export const QuestionBankView: React.FC = () => {
     return defaultCreativeQuestions.filter(cq => {
       if (cq.subjectId !== currentSubject.id) return false;
       if (cq.paperNumber !== currentPaper.paperNumber) return false;
+      if (currentChapter && cq.chapterId !== currentChapter.id) return false;
       if (searchQuery.trim()) {
         const query = searchQuery.toLowerCase();
         return cq.stimulus.toLowerCase().includes(query) || cq.subQuestions.some(sq => sq.question.toLowerCase().includes(query));
@@ -320,10 +319,6 @@ export const QuestionBankView: React.FC = () => {
       return true;
     });
   }, [currentSubject.id, currentPaper.paperNumber, searchQuery]);
-
-  const toggleSolution = (id: string) => {
-    setExpandedSolutions(prev => ({ ...prev, [id]: !prev[id] }));
-  };
 
   const toggleCq = (id: string) => {
     setExpandedCqs(prev => ({ ...prev, [id]: !prev[id] }));
@@ -345,11 +340,11 @@ export const QuestionBankView: React.FC = () => {
   };
 
   return (
-    <div className="space-y-6 pb-12 animate-fade-in">
+    <div className="w-full min-w-0 space-y-4 sm:space-y-6 pb-24 sm:pb-12 animate-fade-in">
       {/* Header */}
       <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <div>
-          <div className="flex items-center gap-2 mb-1">
+          <div className="flex flex-wrap items-center gap-2 mb-1">
             <span className="text-xs font-bold px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-700 dark:bg-blue-900/40 dark:text-blue-300">
               K&M ভেরিফাইড প্রশ্ন ভাণ্ডার
             </span>
@@ -367,7 +362,7 @@ export const QuestionBankView: React.FC = () => {
 
         <button
           onClick={handleLaunchPracticeExam}
-          className="px-4 py-2.5 rounded-2xl text-xs font-bold bg-gradient-to-r from-blue-600 to-indigo-600 text-white hover:from-blue-700 hover:to-indigo-700 shadow-md shadow-blue-500/20 flex items-center gap-2 shrink-0"
+          className="w-full sm:w-auto justify-center px-4 py-2.5 rounded-2xl text-xs font-bold bg-gradient-to-r from-blue-600 to-indigo-600 text-white hover:from-blue-700 hover:to-indigo-700 shadow-md shadow-blue-500/20 flex items-center gap-2 shrink-0"
         >
           <Sparkles className="w-4 h-4" />
           <span>এই অধ্যায়ের লাইভ টেস্ট দিন</span>
@@ -454,9 +449,9 @@ export const QuestionBankView: React.FC = () => {
       </div>
 
       {/* LEVEL 3: Mode Toggle (MCQ vs CQ) & Filters */}
-      <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 bg-white dark:bg-slate-900 p-3 sm:p-4 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-sm">
+      <div className="min-w-0 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 bg-white dark:bg-slate-900 p-3 sm:p-4 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-sm">
         {/* MCQ vs CQ Toggle */}
-        <div className="flex items-center bg-slate-100 dark:bg-slate-800 p-1 rounded-2xl shrink-0">
+        <div className="grid grid-cols-2 w-full sm:w-auto items-center bg-slate-100 dark:bg-slate-800 p-1 rounded-2xl shrink-0">
           <button
             onClick={() => setActiveTabMode('mcq')}
             className={`px-4 py-2 rounded-xl text-xs font-bold transition ${
@@ -480,7 +475,7 @@ export const QuestionBankView: React.FC = () => {
         </div>
 
         {/* Search & Origin Filter */}
-        <div className="flex items-center gap-2 flex-1 max-w-lg">
+        <div className="flex flex-col sm:flex-row items-stretch gap-2 flex-1 min-w-0 max-w-lg">
           <div className="relative flex-1">
             <Search className="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" />
             <input
@@ -496,7 +491,7 @@ export const QuestionBankView: React.FC = () => {
             <select
               value={filterSource}
               onChange={e => setFilterSource(e.target.value as any)}
-              className="px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 font-medium"
+              className="w-full sm:w-auto max-w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 font-medium"
             >
               <option value="all">সকল প্রশ্ন (২০১০-২০২৬)</option>
               <option value="board">অফিসিয়াল বোর্ড প্রশ্ন</option>
@@ -511,14 +506,14 @@ export const QuestionBankView: React.FC = () => {
         <div className="space-y-4">
           {filteredMcqs.length > 0 ? (
             filteredMcqs.map((q, idx) => {
-              const isExpanded = !!expandedSolutions[q.id];
+              const isAnswerVisible = !!expandedAnswers[q.id];
               return (
                 <div
                   key={q.id}
-                  className="bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-6 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4"
+                  className="min-w-0 bg-white dark:bg-slate-900 rounded-2xl sm:rounded-3xl p-3.5 sm:p-6 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4"
                 >
                   {/* Question Header & Meta */}
-                  <div className="flex items-center justify-between text-xs">
+                  <div className="flex flex-wrap items-start justify-between gap-2 text-xs">
                     <div className="flex items-center gap-2">
                       <span className="font-bold text-blue-600 dark:text-blue-400 uppercase">
                         {currentSubject.name} • {currentPaper.title}
@@ -555,7 +550,7 @@ export const QuestionBankView: React.FC = () => {
                           <div
                             key={oIdx}
                             className={`p-3 rounded-2xl border text-xs sm:text-sm font-medium transition ${
-                              isExpanded && isCorrect
+                              isAnswerVisible && isCorrect
                                 ? 'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-400 font-bold text-emerald-800 dark:text-emerald-300'
                                 : 'bg-slate-50 dark:bg-slate-800/40 border-slate-200 dark:border-slate-800 text-slate-800 dark:text-slate-200'
                             }`}
@@ -570,59 +565,31 @@ export const QuestionBankView: React.FC = () => {
                     </div>
                   )}
 
-                  {/* Toggle Solution Action */}
-                  <div className="pt-2 flex items-center justify-between border-t border-slate-100 dark:border-slate-800">
-                    <button
-                      onClick={() => toggleSolution(q.id)}
-                      className="text-xs font-bold text-blue-600 dark:text-blue-400 hover:underline flex items-center gap-1"
-                    >
-                      <span>{isExpanded ? 'ব্যাখ্যা লুকান' : 'সঠিক উত্তর ও বিস্তারিত সমাধান দেখুন'}</span>
-                      {isExpanded ? <ChevronDown className="w-3.5 h-3.5" /> : <ChevronRight className="w-3.5 h-3.5" />}
-                    </button>
+                  {/* Separate answer and explanation controls */}
+                  <div className="pt-2 flex flex-col sm:flex-row flex-wrap items-start sm:items-center justify-between gap-2 border-t border-slate-100 dark:border-slate-800">
+                    <div className="flex flex-wrap items-center gap-4">
+                      <button
+                        onClick={() => setExpandedAnswers(prev => ({ ...prev, [q.id]: !prev[q.id] }))}
+                        className="text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:underline flex items-center gap-1"
+                      >
+                        <span>{isAnswerVisible ? 'উত্তর লুকান' : 'শুধু উত্তর দেখুন'}</span>
+                        {isAnswerVisible ? <ChevronDown className="w-3.5 h-3.5" /> : <ChevronRight className="w-3.5 h-3.5" />}
+                      </button>
+                    </div>
                     <span className="text-[11px] text-slate-400 font-mono">
                       {q.origin}
                     </span>
                   </div>
 
-                  {/* Expanded Solution & Why Incorrect Analysis */}
-                  {isExpanded && (
-                    <div className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 space-y-3 animate-fade-in text-xs">
-                      <div>
-                        <span className="font-bold text-emerald-600 dark:text-emerald-400 block mb-1">
-                          ✓ সঠিক উত্তর: {q.options ? q.options[q.correctOptionIndex || 0] : ''}
-                        </span>
-                        <p className="text-slate-700 dark:text-slate-300 leading-relaxed">
-                          <strong>মূল ব্যাখ্যা: </strong>{q.explanation}
-                        </p>
-                      </div>
-
-                      {q.stepByStepSolution && q.stepByStepSolution.length > 0 && (
-                        <div className="p-3 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 space-y-1">
-                          <span className="font-bold text-slate-900 dark:text-white block mb-0.5">
-                            স্টেপ-বাই-স্টেপ সমাধান (Mathematical Steps):
-                          </span>
-                          <ol className="list-decimal list-inside space-y-1 text-slate-600 dark:text-slate-400 font-mono">
-                            {q.stepByStepSolution.map((step, sIdx) => (
-                              <li key={sIdx}>{step}</li>
-                            ))}
-                          </ol>
-                        </div>
-                      )}
-
-                      {q.whyIncorrect && q.whyIncorrect.length > 0 && (
-                        <div className="space-y-1 pt-1">
-                          <span className="font-bold text-slate-700 dark:text-slate-300 block mb-0.5">
-                            অপশনভিত্তিক ভুল বিশ্লেষণ (Why Other Options are Incorrect):
-                          </span>
-                          <ul className="list-disc list-inside space-y-0.5 text-slate-500">
-                            {q.whyIncorrect.map((w, wIdx) => (
-                              <li key={wIdx}>{w}</li>
-                            ))}
-                          </ul>
-                        </div>
-                      )}
+                  {isAnswerVisible && (
+                    <div className="p-3 rounded-2xl bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-900 animate-fade-in text-xs">
+                      <span className="font-bold text-emerald-700 dark:text-emerald-300">
+                        ✓ সঠিক উত্তর: {q.options && q.correctOptionIndex !== undefined ? q.options[q.correctOptionIndex] : 'উত্তর যোগ করা হয়নি'}
+                      </span>
                     </div>
                   )}
+
+
                 </div>
               );
             })
@@ -652,7 +619,7 @@ export const QuestionBankView: React.FC = () => {
                   className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5"
                 >
                   {/* CQ Meta */}
-                  <div className="flex items-center justify-between text-xs pb-3 border-b border-slate-100 dark:border-slate-800">
+                  <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-xs pb-3 border-b border-slate-100 dark:border-slate-800">
                     <span className="font-bold text-purple-600 dark:text-purple-400 uppercase tracking-wide">
                       সৃজনশীল প্রশ্ন নং {cqIdx + 1} • {cq.chapterTitle}
                     </span>
@@ -678,7 +645,7 @@ export const QuestionBankView: React.FC = () => {
                         key={sq.part}
                         className="p-4 rounded-2xl bg-white dark:bg-slate-850 border border-slate-200 dark:border-slate-800 space-y-2 text-xs"
                       >
-                        <div className="flex items-center justify-between">
+                        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5">
                           <span className="font-bold text-sm text-slate-900 dark:text-white">
                             {sq.part}. {sq.question}
                           </span>

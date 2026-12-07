@@ -57,7 +57,8 @@ export const nctb13SubjectMasterCatalog: OfficialCurriculumPaperInfo[] = [
       { chapterNumber: 23, title: 'নূরলদীনের কথা মনে পড়ে যায় — সৈয়দ শামসুল হক', englishTitle: 'Nuruldeener Kotha Mone Pore Jay', coreConcepts: ['কৃষক বিদ্রোহ', 'জাগো বাহে স্লোগান', 'মুক্তিযুদ্ধ ও প্রতিরোধ'], importance: 'Most Important (3-Star)' },
       { chapterNumber: 24, title: 'ছবি — আবু হেনা মোস্তফা কামাল', englishTitle: 'Chhobi', coreConcepts: ['শহীদের রক্তঋণ', 'স্বাধীনতার প্রকৃত মূল্য', 'সুবিধাবাদের বিরুদ্ধে শ্লেষ'], importance: 'High Priority' },
       { chapterNumber: 25, title: 'লালসালু — সৈয়দ ওয়ালীউল্লাহ', englishTitle: 'Lalsalu (Novel)', coreConcepts: ['মজিদ চরিত্র ও ধর্মব্যবসা', 'গ্রামীণ সমাজ ও কুসংস্কার', 'ক্ষমতা ও শোষণ'], importance: 'Most Important (3-Star)' },
-      { chapterNumber: 26, title: 'সিরাজউদ্দৌলা — সিকান্দার আবু জাফর', englishTitle: 'Sirajuddaula (Drama)', coreConcepts: ['নবাব সিরাজের চরিত্র', 'মীরজাফরের বিশ্বাসঘাতকতা', 'দেশপ্রেম ও ষড়যন্ত্র'], importance: 'Most Important (3-Star)' }
+      { chapterNumber: 26, title: 'সিরাজউদ্দৌলা — সিকান্দার আবু জাফর', englishTitle: 'Sirajuddaula (Drama)', coreConcepts: ['নবাব সিরাজের চরিত্র', 'মীরজাফরের বিশ্বাসঘাতকতা', 'দেশপ্রেম ও ষড়যন্ত্র'], importance: 'Most Important (3-Star)' },
+      { chapterNumber: 27, title: 'সাহিত্যে খেলা — প্রমথ চৌধুরী', englishTitle: 'Sahittye Khela', coreConcepts: ['সাহিত্যের আদর্শ ও উদ্দেশ্য', 'সাহিত্য ও শিক্ষার পার্থক্য', 'আনন্দ ও নিষ্কাম সৃষ্টিশীলতা'], importance: 'Most Important (3-Star)' }
     ]
   },
 

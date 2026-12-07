@@ -10,13 +10,16 @@ import {
   Layers,
   Award,
   ArrowRight,
-  BookMarked
+  BookMarked,
+  ClipboardList,
+  NotebookPen
 } from 'lucide-react';
 
 export const HscLibraryView: React.FC = () => {
   const {
     curriculum,
     studentData,
+    questionBank,
     selectedSubjectId,
     selectedPaperNumber,
     setSelectedSubjectId,
@@ -28,6 +31,7 @@ export const HscLibraryView: React.FC = () => {
 
   const [activeSubjectTab, setActiveSubjectTab] = useState<string>(selectedSubjectId || 'ban');
   const [activePaperNum, setActivePaperNum] = useState<1 | 2>(selectedPaperNumber || 1);
+  const [studyMode, setStudyMode] = useState<'learn' | 'mcq' | 'cq' | null>(null);
 
   // Keep state synchronized with global context
   useEffect(() => {
@@ -57,8 +61,18 @@ export const HscLibraryView: React.FC = () => {
     setActivePage('learning_workspace');
   };
 
+  const handleOpenChapterMode = (chapter: Chapter) => {
+    setSelectedSubjectId(currentSubject.id);
+    setSelectedPaperNumber(currentPaper.paperNumber);
+    setSelectedChapterId(chapter.id);
+    if (chapter.topics[0]) setSelectedTopicId(chapter.topics[0].id);
+    if (studyMode === 'learn') handleOpenWorkspace(chapter);
+    else if (studyMode === 'mcq') setActivePage('previous_board_papers');
+    else if (studyMode === 'cq') setActivePage('cq_practice');
+  };
+
   return (
-    <div className="space-y-6 pb-12 animate-fade-in">
+    <div className="w-full min-w-0 space-y-4 sm:space-y-6 pb-24 sm:pb-12 animate-fade-in">
       {/* Header */}
       <div>
         <h2 className="text-xl sm:text-2xl font-black text-slate-900 dark:text-white">
@@ -78,6 +92,7 @@ export const HscLibraryView: React.FC = () => {
               key={subject.id}
               onClick={() => {
                 setActiveSubjectTab(subject.id);
+                setStudyMode(null);
                 setActivePaperNum(1);
                 setSelectedSubjectId(subject.id);
               }}
@@ -99,7 +114,7 @@ export const HscLibraryView: React.FC = () => {
       </div>
 
       {/* Paper Switcher (1st Paper vs 2nd Paper) */}
-      <div className="flex items-center gap-3">
+      <div className="flex flex-wrap items-center gap-2 sm:gap-3">
         {currentSubject.papers.map(paper => (
           <button
             key={paper.id}
@@ -118,46 +133,38 @@ export const HscLibraryView: React.FC = () => {
         ))}
       </div>
 
-      {/* Bangla 1st Paper Full Syllabus Banner */}
-      {currentSubject.id === 'ban' && activePaperNum === 1 && (
-        <div className="bg-gradient-to-r from-emerald-600 to-teal-700 text-white rounded-3xl p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-sm animate-fade-in">
-          <div className="space-y-1">
-            <div className="flex items-center gap-2">
-              <span className="text-xs font-bold px-2 py-0.5 rounded-full bg-white/20">
-                সাহিত্যপাঠ ও সহপাঠ — প্রাথমিক তালিকা
-              </span>
-              <span className="text-xs font-mono">১২ গদ্য + ১২ পদ্য + ১ উপন্যাস + ১ নাটক (মোট ২৬টি পাঠ্যবস্তু)</span>
-            </div>
-            <p className="text-xs text-emerald-100 max-w-xl">
-              বঙ্কিমচন্দ্র, রবীন্দ্রনাথ, কাজী নজরুল ইসলাম, মানিক বন্দ্যোপাধ্যায় সহ সকল সাহিত্যিকের পূর্ণাঙ্গ পাঠ, মূলভাব, গুরুত্বপূর্ণ পঙক্তি ও পরীক্ষার ফোকাস।
-            </p>
-          </div>
-          <button
-            onClick={() => setActivePage('bangla_center')}
-            className="px-4 py-2 rounded-xl text-xs font-bold bg-white text-emerald-900 hover:bg-emerald-50 transition flex items-center gap-1.5 shrink-0"
-          >
-            <BookMarked className="w-4 h-4" />
-            <span>সাহিত্যপাঠ কেন্দ্র খুলুন</span>
-          </button>
-        </div>
-      )}
+      {/* Three learning paths for every subject */}
+      <div className="grid grid-cols-3 gap-2 sm:gap-3">
+        <button onClick={() => setStudyMode('learn')} className={`min-w-0 rounded-2xl border p-3 sm:p-4 text-left transition ${studyMode === 'learn' ? 'border-blue-500 bg-blue-50 dark:bg-blue-950/30' : 'border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900'}`}>
+          <BookOpen className="w-6 h-6 text-blue-600 mb-2" /><div className="font-bold text-sm text-slate-900 dark:text-white">শিখি</div><p className="text-xs text-slate-500 mt-1">নোট, ব্যাখ্যা ও উদাহরণ</p>
+        </button>
+        <button onClick={() => setStudyMode('mcq')} className={`rounded-2xl border p-4 text-left transition ${studyMode === 'mcq' ? 'border-blue-500 bg-blue-50 dark:bg-blue-950/30' : 'border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900'}`}>
+          <ClipboardList className="w-6 h-6 text-blue-600 mb-2" /><div className="font-bold text-sm text-slate-900 dark:text-white">MCQ</div><p className="text-xs text-slate-500 mt-1">অধ্যায়ভিত্তিক বহুনির্বাচনী</p>
+        </button>
+        <button onClick={() => setStudyMode('cq')} className={`rounded-2xl border p-4 text-left transition ${studyMode === 'cq' ? 'border-blue-500 bg-blue-50 dark:bg-blue-950/30' : 'border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900'}`}>
+          <NotebookPen className="w-6 h-6 text-blue-600 mb-2" /><div className="font-bold text-sm text-slate-900 dark:text-white">CQ</div><p className="text-xs text-slate-500 mt-1">সৃজনশীল প্রশ্ন ও সমাধান</p>
+        </button>
+      </div>
 
-      {/* Chapters Grid */}
-      <div className="space-y-4">
+      {studyMode && <div className="rounded-2xl bg-blue-50 dark:bg-blue-950/30 border border-blue-100 dark:border-blue-900 p-3 sm:p-4"><div className="font-bold text-sm text-blue-900 dark:text-blue-200">{studyMode === 'learn' ? 'শিখি' : studyMode === 'mcq' ? 'MCQ অনুশীলন' : 'CQ অনুশীলন'} — অধ্যায় নির্বাচন করুন</div><p className="text-xs text-blue-700 dark:text-blue-300 mt-1">{currentSubject.name} • {currentPaper.title}</p></div>}
+
+      {/* Chapters Grid: shown only after choosing one of the three modes */}
+      {studyMode && <div className="space-y-4">
         {currentPaper.chapters.map((chapter, cIdx) => {
           const completedInChap = chapter.topics.filter(t =>
             studentData.confirmedCompletedTopics.includes(t.id)
           ).length;
           const chapPercentage = chapter.topics.length > 0 ? Math.round((completedInChap / chapter.topics.length) * 100) : 0;
+          const chapterMcqCount = questionBank.filter(q => q.subjectId === currentSubject.id && Number(q.paperNumber) === Number(currentPaper.paperNumber) && q.chapterId === chapter.id).length;
 
           return (
             <div
               key={chapter.id}
-              className="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-md transition"
+              className="min-w-0 bg-white dark:bg-slate-900 rounded-2xl sm:rounded-3xl p-3.5 sm:p-6 border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-md transition"
             >
               <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 mb-4">
                 <div>
-                  <div className="flex items-center gap-2 mb-1">
+                  <div className="flex flex-wrap items-center gap-2 mb-1">
                     <span className="text-[11px] font-bold px-2 py-0.5 rounded-md bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300 font-mono">
                       অধ্যায় {chapter.chapterNumber}
                     </span>
@@ -178,31 +185,40 @@ export const HscLibraryView: React.FC = () => {
                 </div>
 
                 {/* Chapter Progress & Workspace Action */}
-                <div className="flex items-center gap-4 w-full sm:w-auto justify-between sm:justify-end shrink-0 pt-2 sm:pt-0">
+                <div className="flex flex-wrap items-center gap-3 w-full sm:w-auto justify-between sm:justify-end shrink-0 pt-2 sm:pt-0">
                   <div className="text-right">
-                    <div className="text-xs font-bold text-slate-800 dark:text-slate-200 font-mono">
-                      {completedInChap} / {chapter.topics.length} সমাপ্ত
-                    </div>
-                    <div className="w-24 h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden mt-1">
-                      <div
-                        className="h-full bg-blue-600 rounded-full"
-                        style={{ width: `${chapPercentage}%` }}
-                      />
-                    </div>
+                    {studyMode === 'learn' ? (
+                      <>
+                        <div className="text-xs font-bold text-slate-800 dark:text-slate-200 font-mono">
+                          {completedInChap} / {chapter.topics.length} টপিক সমাপ্ত
+                        </div>
+                        <div className="w-24 h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden mt-1">
+                          <div className="h-full bg-blue-600 rounded-full" style={{ width: `${chapPercentage}%` }} />
+                        </div>
+                      </>
+                    ) : studyMode === 'mcq' ? (
+                      <div className="text-xs font-bold text-blue-700 dark:text-blue-300 font-mono">
+                        {chapterMcqCount}টি MCQ
+                      </div>
+                    ) : (
+                      <div className="text-xs font-semibold text-purple-700 dark:text-purple-300">
+                        CQ অনুশীলন
+                      </div>
+                    )}
                   </div>
 
                   <button
-                    onClick={() => handleOpenWorkspace(chapter)}
-                    className="px-4 py-2.5 rounded-xl text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 shadow-sm flex items-center gap-1.5"
+                    onClick={() => handleOpenChapterMode(chapter)}
+                    className="w-full sm:w-auto justify-center px-3 sm:px-4 py-2.5 rounded-xl text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 shadow-sm flex items-center gap-1.5"
                   >
-                    <span>পড়া শুরু (Learn)</span>
+                    <span>{studyMode === 'learn' ? 'পড়া শুরু' : studyMode === 'mcq' ? 'MCQ প্রশ্ন দেখুন' : 'CQ দেখুন'}</span>
                     <ArrowRight className="w-4 h-4" />
                   </button>
                 </div>
               </div>
 
-              {/* Topics Pills */}
-              <div className="border-t border-slate-100 dark:border-slate-800 pt-3">
+              {/* Topics Pills — only for learning mode */}
+              {studyMode === 'learn' && <div className="border-t border-slate-100 dark:border-slate-800 pt-3">
                 <div className="text-[11px] font-semibold text-slate-400 uppercase tracking-wider mb-2">
                   অধ্যায়ের অন্তর্ভুক্ত মূল টপিকসমূহ:
                 </div>
@@ -233,11 +249,11 @@ export const HscLibraryView: React.FC = () => {
                     );
                   })}
                 </div>
-              </div>
+              </div>}
             </div>
           );
         })}
-      </div>
+      </div>}
     </div>
   );
 };
