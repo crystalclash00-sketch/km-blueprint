@@ -7,7 +7,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-1",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "অনুপমের বাবার প্রথম অবসর ছিল কোনটি?",
     "options": [
@@ -26,7 +26,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-2",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'আমি যা বলিব তাই হইবে'-'অপরিচিতা' গল্পে উক্তিটি কার?",
     "options": [
@@ -45,7 +45,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-3",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'অপরিচিতা' গল্পে শম্ভুনাথ বাবুর পরিচয় সম্পর্কে বলা হয়েছে- *(কু. বো. ২৫)* i. বয়স তাঁর চল্লিশের কিছু এপারে বা ওপারে ii. চুল কাঁচা, গোঁফে পাক ধরিতে আরম্ভ করিয়াছে মাত্র iii. সুপুরুষ বটে নিচের কোনটি সঠিক?",
     "options": [
@@ -64,7 +64,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-4",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'অপরিচিতা' গল্পের কথকের নাম কী?",
     "options": [
@@ -83,7 +83,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-5",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "\"আমার কন্যার গহনা আমি চুরি করিব একথা যারা মনে করে তাদের হাতে আমি কন্যা দিতে পারি না।\" 'অপরিচিতা' গল্পের উক্তিটিতে শম্ভুনাথ বাবুর কোন মনোভাবের প্রকাশ ঘটেছে?",
     "options": [
@@ -102,7 +102,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-6",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "কোন ঘটনাকে 'অপরিচিতা' গল্পের শীর্ষ মুহূর্ত বলা যায়?",
     "options": [
@@ -121,7 +121,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-7",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'অচলায়তন' রবীন্দ্রনাথের কোন ধরনের গ্রন্থ?",
     "options": [
@@ -140,7 +140,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-8",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'অপরিচিতা' গল্পে কোন বয়সটা না দৈর্ঘ্যে না গুণে বড়?",
     "options": [
@@ -159,7 +159,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-9",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক: মাতৃস্নেহ সন্তানকে একদিকে পরিপুষ্ট করে আবার অন্যদিকে এর আধিক্য সন্তানকে অসহায় করে। অতিরিক্ত মাতৃস্নেহ মানুষকে আপন শক্তির মর্যাদা বুঝতে অক্ষম করে রাখে।\nপ্রশ্ন: 'অপরিচিতা' গল্পের কোন চরিত্রটি উদ্দীপকের বক্তব্যকে সমর্থন করে?",
     "options": [
@@ -178,7 +178,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-10",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক: মাতৃস্নেহ সন্তানকে একদিকে পরিপুষ্ট করে আবার অন্যদিকে এর আধিক্য সন্তানকে অসহায় করে। অতিরিক্ত মাতৃস্নেহ মানুষকে আপন শক্তির মর্যাদা বুঝতে অক্ষম করে রাখে।\nপ্রশ্ন: উক্ত চরিত্রে কোন বৈশিষ্ট্যটি প্রাধান্য পেয়েছে?",
     "options": [
@@ -197,7 +197,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-11",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'অপরিচিতা' গল্পে 'মকরমুখো' বলতে যার মুখাবয়ব বোঝানো হয়েছে--",
     "options": [
@@ -216,7 +216,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-12",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "\"প্রমাণ হইয়া গেছে, আমি কেহই নই।\"-'অপরিচিতা' গল্পের এই উক্তিতে 'আমি কেহই নই' বলতে অনুপমের কী বোঝানো হয়েছে?",
     "options": [
@@ -235,7 +235,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-13",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "পুরুষতন্ত্রের অমানবিকতার স্ফূরণ ঘটেছে কোন গল্পে?",
     "options": [
@@ -254,7 +254,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-14",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "বিয়ের আলোচনার সময় অনুপমের বয়স কত ছিল?",
     "options": [
@@ -273,7 +273,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-15",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'অপরিচিতা' গল্পে কল্যাণীকে আর্শীবাদ করতে যায়-",
     "options": [
@@ -292,7 +292,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-16",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'তবু ইহার বিশেষ মূল্য আছে'- এখানে মূল্য বলতে বোঝানো হয়েছে-",
     "options": [
@@ -311,7 +311,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-17",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "কলি যে চারপোয়া হইয়া আসিল।- বাক্যটিতে 'চারপোয়া' শব্দটি কী অর্থে ব্যবহৃত হয়েছে?",
     "options": [
@@ -330,7 +330,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-18",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'অপরিচিতা' গল্পে 'জড়িমা' শব্দের অর্থ কী?",
     "options": [
@@ -349,7 +349,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-19",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "অনুপমের মামার সঙ্গে নিয়ে যাওয়া সেকরাকে দিয়ে কল্যাণীর গহনা পরীক্ষার কারণ- *(নটর ডেম কলেজ, ঢাকা ২৪)* i. গহনার পরিমাণ সম্পর্কে নিশ্চিত হওয়া ii. শম্ভুনাথ সেনের প্রতি অবিশ্বাস iii. গহনা আসল কি না যাচাই করা নিচের কোনটি সঠিক?",
     "options": [
@@ -368,7 +368,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-20",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'শেষের কবিতা' রবীন্দ্রনাথ ঠাকুর-এর কোন জাতীয় গ্রন্থ?",
     "options": [
@@ -387,7 +387,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-21",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "‘অপরিচিতা' গল্পে কল্যাণীকে আশীর্বাদ করতে যায় কে?",
     "options": [
@@ -406,7 +406,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-22",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "‘তবু ইহার বিশেষ মূল্য আছে' এখানে মূল্য বলতে বোঝানো হয়েছে-",
     "options": [
@@ -425,7 +425,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-23",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'অপরিচিতা' গল্পের শীর্ষ-মুহূর্ত কোনটি?",
     "options": [
@@ -444,7 +444,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-24",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "মামাকে অনুপম তার ভাগ্য দেবতার এজেন্ট বলেছিল কেন?",
     "options": [
@@ -463,7 +463,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-25",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "অনুপমের বিয়ে সম্বন্ধে মামা আর কথা তোলেননি কেন?",
     "options": [
@@ -482,7 +482,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-26",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'অপরিচিতা' গল্পের কল্যাণী কীসের প্রতীক?",
     "options": [
@@ -501,7 +501,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-27",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'অপরিচিতা' গল্পের বিয়ের অনুষ্ঠানে কন্যার গয়না মাপার ঘটনায় কীসের প্রকাশ ঘটেছে?",
     "options": [
@@ -520,7 +520,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-28",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "নিচের কোনটি রবীন্দ্রনাথ ঠাকুর কর্তৃক রচিত কাব্যনাট্য?",
     "options": [
@@ -539,7 +539,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-29",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'তাহা হইলে তামাশার যেটুকু বাকি আছে তাহা পুরা হইবে।' এটা বুঝিয়ে দেয়-",
     "options": [
@@ -558,7 +558,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-30",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক: “বিখ্যাত ফুড ব্লগার মিনহাজ খানকে রান্না বিষয়ের একটি অনুষ্ঠানে নিমন্ত্রণ জানানো হয়। সেখানে অত্যন্ত সুস্বাদু বেশকিছু খাবার থাকলেও মিনহাজ খান সকল খাবারেরই অত্যন্ত প্রশংসা করলেন, কিন্তু কিছু ক্ষেত্রে তিনি একটু বাড়িয়েও বললেন।\nপ্রশ্ন: উদ্দীপকের মিনহাজ খানের সাথে 'অপরিচিতা' গল্পের কার বৈসাদৃশ্য পাওয়া যায়?",
     "options": [
@@ -577,7 +577,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-31",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক: “বিখ্যাত ফুড ব্লগার মিনহাজ খানকে রান্না বিষয়ের একটি অনুষ্ঠানে নিমন্ত্রণ জানানো হয়। সেখানে অত্যন্ত সুস্বাদু বেশকিছু খাবার থাকলেও মিনহাজ খান সকল খাবারেরই অত্যন্ত প্রশংসা করলেন, কিন্তু কিছু ক্ষেত্রে তিনি একটু বাড়িয়েও বললেন।\nপ্রশ্ন: উদ্দীপকে মিনহাজ খান চরিত্রের যে দিকটি 'অপরিচিতা' গল্পের বৈসাদৃশ্য নির্দেশক চরিত্রে দেখা যায় না- i. রুচিবোধের অভাব ii. বাড়িয়ে বলার অভ্যাস iii. পরিমিতবোধ নিচের কোনটি সঠিক?",
     "options": [
@@ -596,7 +596,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-32",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "কল্যাণীর পিতা- *(সরকারি আজিজুল হক কলেজ, বগুড়া ২৪)* i. দৃঢ়চেতা ব্যক্তি ii. একজন আদর্শ পিতা iii. অন্যায়ের ক্ষেত্রে প্রতিবাদী নিচের কোনটি সঠিক?",
     "options": [
@@ -615,7 +615,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-33",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "“মন্দ নয় হে। খাঁটি সোনা বটে।”- কার উক্তি?",
     "options": [
@@ -634,7 +634,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-34",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'সেখানে গরিব গৃহস্থের মতোই থাকেন।'- কোন জায়গার কথা বলা হয়েছে?",
     "options": [
@@ -653,7 +653,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-35",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'আমার ভাগ্যে প্রজাপতির সঙ্গে পঞ্চশরের কোনো বিরোধ নাই।'- কথাটির মর্মার্থ নিচের কোনটিতে প্রকাশ পেয়েছে?",
     "options": [
@@ -672,7 +672,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-36",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "কন্যার রূপ-গুণের বর্ণনায় বিনুদাদা বলেছিলেন- *(ঢা. বো. ২৪)* i. মন্দ নয় হে। ii. খাঁটি সোনা বটে! iii. খাঁটি সোনা হে; নিচের কোনটি সঠিক?",
     "options": [
@@ -691,7 +691,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-37",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'দক্ষযজ্ঞ' শব্দের অর্থ কী?",
     "options": [
@@ -710,7 +710,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-38",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "রবীন্দ্রনাথ ঠাকুর কত সালে সাহিত্যে নোবেল পুরষ্কার পান?",
     "options": [
@@ -729,7 +729,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-39",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "অনুপমের মামার কোন ধরনের কন্যা পছন্দ নয়?",
     "options": [
@@ -748,7 +748,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-40",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "শানাই, ঢোল ও কাঁসি-এই তিন প্রকার বাদ্যযন্ত্রে সৃষ্ট ঐক্যতানবাদককে বলে—",
     "options": [
@@ -767,7 +767,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-41",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'অপরিচিতা' গল্পে অনুপমের আসল অভিভাবক কে?",
     "options": [
@@ -786,7 +786,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-42",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'অপরিচিতা' গল্পে কল্যাণী \"মাতৃ-আজ্ঞা” বলতে কী বুঝিয়েছে?",
     "options": [
@@ -805,7 +805,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-43",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'অপরিচিতা' গল্পে কল্যাণীর বিয়ে না করার সিদ্ধান্তের কারণ কী ছিল?",
     "options": [
@@ -824,7 +824,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-44",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'অপরিচিতা' গল্পে শম্ভুনাথ সেনের পেশা কী?",
     "options": [
@@ -843,7 +843,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-45",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "\"ঠাট্টার সম্পর্কটিকে স্থায়ী করিবার ইচ্ছা আমার নাই\"- উক্তিটি কার?",
     "options": [
@@ -862,7 +862,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-46",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "অনুপম তার মামাকে 'ফল্গুর বালি' বলার কারণ, তিনি-",
     "options": [
@@ -881,7 +881,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-47",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'অপরিচিতা' গল্পে কল্যাণী কোন স্টেশনে নেমেছিল?",
     "options": [
@@ -900,7 +900,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-48",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "অধিক বয়স হওয়া সত্ত্বেও কল্যাণীকে মামার পছন্দ করার কারণ ছিল- *(চ. বো. ২৪)* i. পণের টাকার প্রতি লোভ ii. বাবা-মায়ের একমাত্র সন্তান iii. গুণবতী ও রূপসী নিচের কোনটি সঠিক?",
     "options": [
@@ -919,7 +919,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-49",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "পরিবারে অনুপমের আসল অভিভাবক কে?",
     "options": [
@@ -938,7 +938,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-50",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'অপরিচিতা' কোন পুরুষের জবানিতে লেখা গল্প।",
     "options": [
@@ -957,7 +957,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-51",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'অপরিচিতা' গল্পের প্রতিপাদ্য— *(রা. বো. ২৩)* i. পণপ্রথার বিরুদ্ধাচরণ ii. দেশসেবা iii. বর্ণভেদ নিচের কোনটি সঠিক?",
     "options": [
@@ -976,7 +976,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-52",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "রবীন্দ্রনাথ ঠাকুরের প্রথম কাব্যগ্রন্থের নাম কী?",
     "options": [
@@ -995,7 +995,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-53",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'অপরিচিতা' গল্পটি কার জবানীতে লেখা?",
     "options": [
@@ -1014,7 +1014,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-54",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'অপরিচিতা' গল্পে উল্লিখিত 'ফল্গু’ নদীর বৈশিষ্ট্য কী?",
     "options": [
@@ -1033,7 +1033,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-55",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "\"থাকিবার মধ্যে ভিতরে আছেন মা এবং বাইরে আছেন মামা।\" অনুপমের এ উক্তিতে প্রকাশ পেয়েছে তার- *(সি. বো. ২৩)* i. অপারগতা ii. পরনির্ভরতা iii. ব্যক্তিত্বহীনতা নিচের কোনটি সঠিক?",
     "options": [
@@ -1052,7 +1052,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-56",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'অপরিচিতা' গল্পে আসর জমাতে অদ্বিতীয় কে?",
     "options": [
@@ -1071,7 +1071,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-57",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "অনুপমের বাবার প্রথম অবকাশ ছিল কোনটি?",
     "options": [
@@ -1090,7 +1090,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-58",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "“এ জীবনটা না দৈর্ঘ্যের হিসাবে বড়, না গুণের হিসাবে।”- কথাটি দ্বারা কী বোঝানো হয়েছে?",
     "options": [
@@ -1109,7 +1109,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-59",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "‘অপরিচিতা' গল্পে সরস রসনার গুণ আছে কার?",
     "options": [
@@ -1128,7 +1128,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-60",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "“আমি মাথা হেঁট করিয়া চুপ করিয়া রহিলাম” - উক্তিটি থেকে বোঝা যায় অনুপম - *(চ. বো. ২৩)* i. মেরুদণ্ডহীন ii. বিবেকবোধহীন iii. ব্যক্তিত্বহীন নিচের কোনটি সঠিক?",
     "options": [
@@ -1147,7 +1147,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-61",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "“সে নিজের চারদিকের সকলের চেয়ে অধিক রজনীগন্ধার শুভ্র মঞ্জরির মতো সরল বৃন্তটির উপরে দাঁড়াইয়া, যে গাছে ফুটিয়াছে সেই গাছকে সে একেবারে অতিক্রম করিয়া উঠিয়াছে” \\~ কে?",
     "options": [
@@ -1166,7 +1166,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-62",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "\"অপরিচিতা\" গল্পের শীর্ষ মুহূর্ত (গ্রন্থিবন্ধন) কোনটি?",
     "options": [
@@ -1185,7 +1185,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-63",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'অপরিচিতা' গল্পে কল্যাণীর বিয়ে না করার সিদ্ধান্তের কারণ কী ছিলো?",
     "options": [
@@ -1204,7 +1204,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-64",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'ঠাট্টার সম্পর্কটাকে স্থায়ী করিবার ইচ্ছা আমার নাই'- এই উক্তিটিতে কী প্রকাশ পেয়েছে?",
     "options": [
@@ -1223,7 +1223,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-65",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "“যে গাছে সে ফুটিয়াছে সেই গাছকে সে একেবারে অতিক্রম করিয়া উঠিয়াছে।”- এই বর্ণনায় কল্যাণীর কোন বিশেষ দিকের কথা বলা হয়েছে?",
     "options": [
@@ -1242,7 +1242,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-66",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'অপরিচিতা' গল্পে গল্প বলায় পটু কে?",
     "options": [
@@ -1261,7 +1261,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-67",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'অপরিচিতা' গল্পে 'কল্যাণী' বিয়েতে কোন রঙের শাড়ি পরেছে বলে অনুপম কল্পনা করে?",
     "options": [
@@ -1280,7 +1280,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-68",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "\"আমার মতো অক্ষম দুনিয়ায় নাই\" , অনুপমের এই উক্তির মধ্য দিয়ে প্রকাশ পেয়েছে- *(কু. বো. ২২)* i. অনুশোচনা ii. অসহায়ত্ব iii. ক্ষোভ নিচের কোনটি সঠিক?",
     "options": [
@@ -1299,7 +1299,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-69",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'অপরিচিতা' গল্পে বিয়ের অনুষ্ঠানে কন্যার গহনা মাপার মধ্য দিয়ে মামার কোন মনোভাব প্রকাশ পেয়েছে?",
     "options": [
@@ -1318,7 +1318,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-70",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'অপরিচিতা' গল্পে রেলকর্মচারী কতটি টিকিট বেঞ্চে ঝুলিয়েছিল?",
     "options": [
@@ -1337,7 +1337,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-71",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'অপরিচিতা' গল্পের কথকের নাম কী?",
     "options": [
@@ -1356,7 +1356,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-72",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "কে অনুপমকে শিমুল ফুলের সাথে তুলনা করতেন?",
     "options": [
@@ -1375,7 +1375,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-73",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "অনুপমের মামা সাথে করে সেকরা নিয়ে যাওয়ার কারণ",
     "options": [
@@ -1394,7 +1394,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-74",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'তবে চলুন আপনাদের গাড়ি বলিয়া দিই' উক্তিটিতে প্রকাশ পেয়েছে শম্ভুনাথ বাবুর-",
     "options": [
@@ -1413,7 +1413,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-75",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "কল্যাণীকে বিয়ে না দেওয়ার কারণ কী?",
     "options": [
@@ -1432,7 +1432,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-76",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "“তিনি কোনোমতেই কারো কাছে ঠকিবেন না।” – ‘তিনি’ বলতে ‘অপরিচিতা’ গল্পে কাকে বোঝানো হয়েছে?",
     "options": [
@@ -1451,7 +1451,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-77",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "রবীন্দ্রনাথ ঠাকুর কত খ্রিষ্টাব্দে জন্মগ্রহণ করেন?",
     "options": [
@@ -1470,7 +1470,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-78",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "আসর জমাতে অদ্বিতীয় কে?",
     "options": [
@@ -1489,7 +1489,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-79",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "শ্বশুরের সামনে অনুপমের মাথা হেঁট করে রাখার কারণ কী?",
     "options": [
@@ -1508,7 +1508,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-80",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক: স্বাতী সুশিক্ষিত ও আত্মনির্ভরশীল নারী। বিয়ের পর শ্বশুর ও শাশুড়ির চাপে চাকরি ছাড়তে বাধ্য হয়। শ্বশুর-শাশুড়ির ধারণা চাকরিজীবী বউ অহংকারী হয়। তারা সংসারের প্রতি দায়িত্বশীল নয়।\nপ্রশ্ন: 'অপরিচিতা' গল্পের সঙ্গে উদ্দীপকের স্বাতীর বৈসাদৃশ্য কোথায়?",
     "options": [
@@ -1527,7 +1527,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-81",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক: স্বাতী সুশিক্ষিত ও আত্মনির্ভরশীল নারী। বিয়ের পর শ্বশুর ও শাশুড়ির চাপে চাকরি ছাড়তে বাধ্য হয়। শ্বশুর-শাশুড়ির ধারণা চাকরিজীবী বউ অহংকারী হয়। তারা সংসারের প্রতি দায়িত্বশীল নয়।\nপ্রশ্ন: উদ্দীপকের শ্বশুর-শাশুড়ির মানসিকতার সাথে 'অপরিচিতা' গল্পের কোন উক্তিটির মিল রয়েছে?",
     "options": [
@@ -1546,7 +1546,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-82",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "'কলিকাতার বাহিরে বাকি যে পৃথিবীটা আছে সমস্তটাকেই মামা আন্ডামান দ্বীপের অন্তর্গত বলিয়া জানেন।\"- 'অপরিচিতা' গল্পের এ উক্তিতে মামার চরিত্রের যে বৈশিষ্ট্য ফুটে উঠেছে তা হলো-",
     "options": [
@@ -1565,7 +1565,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-83",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক: আদিব ও শাফিক দুই বন্ধু। আদিব অহংকারী, নির্জীব, পৌরুষশূন্য। অন্যদিকে শাফিক উচ্ছল, রসিক। শাফিক যেকোনো পরিবেশে দ্রুত নিজেকে মানিয়ে নেয়। সে হয়ে ওঠে আলোচনার মধ্যমণি।\nপ্রশ্ন: উদ্দীপকের শাফিক 'অপরিচিতা' গল্পের কোন চরিত্রের প্রতিনিধি?",
     "options": [
@@ -1584,7 +1584,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-84",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক: আদিব ও শাফিক দুই বন্ধু। আদিব অহংকারী, নির্জীব, পৌরুষশূন্য। অন্যদিকে শাফিক উচ্ছল, রসিক। শাফিক যেকোনো পরিবেশে দ্রুত নিজেকে মানিয়ে নেয়। সে হয়ে ওঠে আলোচনার মধ্যমণি।\nপ্রশ্ন: কোন কারণে উদ্দীপকের আদিব 'অপরিচিতা' গল্পের অনুপম সাদৃশ্যপূর্ণ? i. অহমিকায় ii. নিস্পৃহতায় iii. মেরুদণ্ডহীনতায় নিচের কোনটি সঠিক?",
     "options": [
@@ -1603,7 +1603,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-85",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "রবীন্দ্রনাথ ঠাকুর কত সালে সাহিত্যে নোবেল পুরস্কার লাভ করেন?",
     "options": [
@@ -1622,7 +1622,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-86",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "কোন ঘটনায় অনুপমের মন 'পুলকের আবেশে' ভরে গিয়েছিল?",
     "options": [
@@ -1641,7 +1641,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-87",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক: বাংলাদেশের অনেক পরিবার যৌতুকের জন্য পুত্রবধূকে নির্যাতন করে। এমনই নির্যাতনের শিকার মমতা। মমতা তার স্বামী ও স্বামীর পরিবারের সকলকে বোঝানোর চেষ্টা করে কিন্তু স্বামীর পরিবারের লোকজন তো দূরের কথা তার স্বামীই কিছু বুঝতে চায় না। তাই মমতা বাধ্য হয়ে স্বামী-সংসার ত্যাগ করে সরকারি প্রাথমিক বিদ্যালয়ে শিক্ষক হিসেবে চাকরি গ্রহণ করে।\nপ্রশ্ন: উদ্দীপকের মমতা তোমার পঠিত কোন চরিত্রের প্রতিনিধিত্ব করে?",
     "options": [
@@ -1660,7 +1660,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-88",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক: বাংলাদেশের অনেক পরিবার যৌতুকের জন্য পুত্রবধূকে নির্যাতন করে। এমনই নির্যাতনের শিকার মমতা। মমতা তার স্বামী ও স্বামীর পরিবারের সকলকে বোঝানোর চেষ্টা করে কিন্তু স্বামীর পরিবারের লোকজন তো দূরের কথা তার স্বামীই কিছু বুঝতে চায় না। তাই মমতা বাধ্য হয়ে স্বামী-সংসার ত্যাগ করে সরকারি প্রাথমিক বিদ্যালয়ে শিক্ষক হিসেবে চাকরি গ্রহণ করে।\nপ্রশ্ন: প্রতিনিধিত্বের কারণ- i. প্রতিবাদী মানসিকতা। ii. পেশাগত জীবন iii. বৈবাহিক অবস্থা নিচের কোনটি সঠিক?",
     "options": [
@@ -1679,7 +1679,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-89",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "অনুপমের বিয়ে ভেঙে যাওয়ার পরে মামা মামলা করার পরিকল্পনা করেছিলেন কিসের জন্য? *(ব. বো. ১৭)* i. বিবাহের চুক্তিভঙ্গে ii. আর্থিক ক্ষতি পোষাতে iii. মানহানির দাবিতে নিচের কোনটি সঠিক?",
     "options": [
@@ -1698,7 +1698,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-90",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক: সহকর্মী বিপিনের দক্ষ ঘটকালিতে বিধানের বিবাহ সম্পন্ন হলো। পাত্রের বয়স বেশি এবং ভালো চাকুরি না করায় উপযুক্ত পাত্রী খুঁজে পাওয়া যাচ্ছিল না। বিধানের বাবার ইচ্ছা ছিল মোটা অঙ্কের যৌতুক নিবেন। বিপিনের ঘটকালির নিপুণ দক্ষতা ও শিক্ষিত ছেলের প্রবল অনিচ্ছা থাকায় যৌতুক নিতে পারলেন না।\nপ্রশ্ন: উদ্দীপকে বিপিন তোমার পঠিত গল্পের কোন চরিত্র স্মরণ করিয়ে দেয়?",
     "options": [
@@ -1717,7 +1717,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-91",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক: সহকর্মী বিপিনের দক্ষ ঘটকালিতে বিধানের বিবাহ সম্পন্ন হলো। পাত্রের বয়স বেশি এবং ভালো চাকুরি না করায় উপযুক্ত পাত্রী খুঁজে পাওয়া যাচ্ছিল না। বিধানের বাবার ইচ্ছা ছিল মোটা অঙ্কের যৌতুক নিবেন। বিপিনের ঘটকালির নিপুণ দক্ষতা ও শিক্ষিত ছেলের প্রবল অনিচ্ছা থাকায় যৌতুক নিতে পারলেন না।\nপ্রশ্ন: উদ্দীপকের 'অপরিচিতা' গল্পের যে দিকটি প্রতিফলিত হয়েছে- i. পণ গ্রহণের বিষয়ে বরের নিরবতা ii. ঘটক চরিত্রের নিপুণ দক্ষতা iii. হৃদয়বৃত্তির কাছে প্রথার পরাজয় নিচের কোনটি সঠিক?",
     "options": [
@@ -1736,7 +1736,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-92",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক: \"মাতৃস্নেহের তুলনা নাই। কিন্তু অতিস্নেহ অনেক সময় অমঙ্গল আনয়ন করে। যে স্নেহের উত্তাপে সন্তানের পরিপুষ্টি, তাহারই আধিক্যে সে অসহায় হইয়া পড়ে।\"\nপ্রশ্ন: উদ্দীপকের বক্তব্য 'অপরিচিতা' গল্পের কোন চরিত্রের কথা মনে করিয়ে দেয়?",
     "options": [
@@ -1755,7 +1755,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-93",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক: \"মাতৃস্নেহের তুলনা নাই। কিন্তু অতিস্নেহ অনেক সময় অমঙ্গল আনয়ন করে। যে স্নেহের উত্তাপে সন্তানের পরিপুষ্টি, তাহারই আধিক্যে সে অসহায় হইয়া পড়ে।\"\nপ্রশ্ন: 'অপরিচিতা' গল্পের কোন বাক্যটি উদ্দীপকের ভাবের প্রতিনিধিত্ব করে?",
     "options": [
@@ -1774,7 +1774,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-94",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক: দেখা হবে, বন্ধু, কারণে আর অকারণে দেখা হবে, বন্ধু, চাপা কোনো অভিমানে দেখা হবে, বন্ধু, সাময়িক বৈরিতায় অস্থির অপারগতায়।\nপ্রশ্ন: উদ্দীপকের বন্ধুত্ব না হওয়ার কারণ 'অপরিচিতা' গল্পের যে দিকটিকে উন্মোচন করেছে-",
     "options": [
@@ -1793,7 +1793,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-95",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক: দেখা হবে, বন্ধু, কারণে আর অকারণে দেখা হবে, বন্ধু, চাপা কোনো অভিমানে দেখা হবে, বন্ধু, সাময়িক বৈরিতায় অস্থির অপারগতায়।\nপ্রশ্ন: উদ্দীপকের 'অস্থির অপারগতার' বিপরীত চিত্র আছে 'অপরিচিতা' গল্পে; তা হলো- i. মনস্তাপ ii. স্বীকারোক্তি iii. আত্মবিবৃতি নিচের কোনটি সঠিক?",
     "options": [
@@ -1812,7 +1812,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-96",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক: মোতালেব সরকার তার বাড়ির একটা দামি শোপিস ভেঙে ফেলায় পরিচারিকা সুরমার মাসিক বেতন পুরোটা কেটে রেখেছে। সুরমা অনেক কান্নাকাটি এবং অনুনয় করেছে যেন বেতনের পুরোটা কেটে রাখা না হয়। কিন্তু মোতালেব সরকার তার সিদ্ধান্তে অটল।\nপ্রশ্ন: উদ্দীপকে 'অপরিচিতা' গল্পের মানসিকতার সাদৃশ্য আছে? i. উদারতা-স্বার্থপরতা ii. সংকীর্ণতা-নীচতা iii. ছাড় না দেওয়ার মানসিকতা নিচের কোনটি সঠিক?",
     "options": [
@@ -1831,7 +1831,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-97",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক: মোতালেব সরকার তার বাড়ির একটা দামি শোপিস ভেঙে ফেলায় পরিচারিকা সুরমার মাসিক বেতন পুরোটা কেটে রেখেছে। সুরমা অনেক কান্নাকাটি এবং অনুনয় করেছে যেন বেতনের পুরোটা কেটে রাখা না হয়। কিন্তু মোতালেব সরকার তার সিদ্ধান্তে অটল।\nপ্রশ্ন: উদ্দীপকের বিষয়বস্তু 'অপরিচিতা' গল্পের কোন মানসিকতার ধারক?",
     "options": [
@@ -1850,7 +1850,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-98",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক: পলাশের বাবার মোটা টাকার যৌতুকের দাবির কারণে পলাশের বিয়ে ভেঙে যেতে বসল। তবে বাবার অনুগত সন্তান হওয়া সত্ত্বেও পলাশ শেষ পর্যন্ত বিনা যৌতুকে শিলাকে বিয়ে করে আনল।\nপ্রশ্ন: উদ্দীপকের পলাশের বাবার আচরণ 'অপরিচিতা' গল্পের কোন চরিত্রকে স্মরণ করিয়ে দেয়?",
     "options": [
@@ -1869,7 +1869,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-99",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক: পলাশের বাবার মোটা টাকার যৌতুকের দাবির কারণে পলাশের বিয়ে ভেঙে যেতে বসল। তবে বাবার অনুগত সন্তান হওয়া সত্ত্বেও পলাশ শেষ পর্যন্ত বিনা যৌতুকে শিলাকে বিয়ে করে আনল।\nপ্রশ্ন: উদ্দীপকের পলাশ চরিত্রের কোন বৈশিষ্ট্যটি 'অপরিচিতা' গল্পের অনুপমের মধ্যে থাকলে বিয়ে ভাঙত না?",
     "options": [
@@ -1888,7 +1888,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-100",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক: সোহেলির বিয়েতে অতিরিক্ত বরযাত্রীর আপ্যায়নে বিঘ্ন ঘটায় কন্যাপক্ষের সাথে বরপক্ষের তুমুল বাক-বিতন্ডা হয়। এতে সোহেলির বাবা এমন বরপক্ষের সাথে আত্মীয়তা না করার সিদ্ধান্ত নেন।\nপ্রশ্ন: উদ্দীপকের সোহেলির বাবার সাথে 'অপরিচিতা' গল্পের কোন চরিত্রের সাদৃশ্য রয়েছে?",
     "options": [
@@ -1907,7 +1907,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-101",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক: সোহেলির বিয়েতে অতিরিক্ত বরযাত্রীর আপ্যায়নে বিঘ্ন ঘটায় কন্যাপক্ষের সাথে বরপক্ষের তুমুল বাক-বিতন্ডা হয়। এতে সোহেলির বাবা এমন বরপক্ষের সাথে আত্মীয়তা না করার সিদ্ধান্ত নেন।\nপ্রশ্ন: উদ্দীপকের সোহেলির বাবা এবং 'অপরিচিতা' গল্পের কল্যাণীর বাবার কন্যা সম্প্রদানে অসম্মতির কারণ- i. তীব্র ক্ষোভ ii. অভিমান iii. আত্মমর্যাদাবোধ নিচের কোনটি সঠিক?",
     "options": [
@@ -1926,7 +1926,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-102",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক (য. বো. ২৩): 'ঘরেতে এলো না সে তো মনে তার নিত্য আসা যাওয়া পরনে ঢাকাই শাড়ি, কপালে সিঁদুর।'\nপ্রশ্ন: উদ্দীপকের চরিত্রটি 'অপরিচিতা' গল্পের কাকে প্রতিনিধিত্ব করে?",
     "options": [
@@ -1945,7 +1945,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-103",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক (য. বো. ২৩): 'ঘরেতে এলো না সে তো মনে তার নিত্য আসা যাওয়া পরনে ঢাকাই শাড়ি, কপালে সিঁদুর।'\nপ্রশ্ন: উদ্দীপকে 'অপরিচিতা' গল্পের যে দিকটি প্রকাশিত হয়েছে—",
     "options": [
@@ -1964,7 +1964,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-104",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক (কু. বো. ২৩): যৌতুক একটি সামাজিক ব্যাধি। এর মূল উৎপাটনে তরুণদের এগিয়ে আসতে হবে। পাশাপাশি নারীশিক্ষার ব্যাপক উন্নতি ঘটাতে হবে।\nপ্রশ্ন: উদ্দীপকের 'তরুণদের এগিয়ে আসতে হবে' বাক্যটি 'অপরিচিতা' গল্পের ক্ষেত্রে কোন চরিত্রের জন্য উপদেশমূলক?",
     "options": [
@@ -1983,7 +1983,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-105",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক (কু. বো. ২৩): যৌতুক একটি সামাজিক ব্যাধি। এর মূল উৎপাটনে তরুণদের এগিয়ে আসতে হবে। পাশাপাশি নারীশিক্ষার ব্যাপক উন্নতি ঘটাতে হবে।\nপ্রশ্ন: উদ্দীপকের সামাজিক ব্যাধি 'অপরিচিতা' গল্পের কোন চরিত্রের মাধ্যমে ফুটে উঠেছে?",
     "options": [
@@ -2002,7 +2002,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-106",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক (ব. বো. ২৩): জ্বালিয়ে রেখেছি মনের প্রদীপ আমার ভুলেভরা বাগানে তোমার ছোঁয়ায় ফুটুক ফুল, সান্ত্বনার আঙুলে দেখ পরগাছা আমারে।\nপ্রশ্ন: উদ্দীপকে অনুপম চরিত্রের কোনটি রয়েছে?",
     "options": [
@@ -2021,7 +2021,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-107",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক (ব. বো. ২৩): জ্বালিয়ে রেখেছি মনের প্রদীপ আমার ভুলেভরা বাগানে তোমার ছোঁয়ায় ফুটুক ফুল, সান্ত্বনার আঙুলে দেখ পরগাছা আমারে।\nপ্রশ্ন: উদ্দীপকে 'অপরিচিতা' গল্পের ন্যায় প্রকাশিত হয়েছে— i. অনুশোচনা ii. অহমিকা iii. অনুনয় নিচের কোনটি সঠিক?",
     "options": [
@@ -2040,7 +2040,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-108",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক (দি. বো. ২৩): যৌতুকের বিষয়টি মীমাংসা না হওয়ায় বিয়ে ভেঙে যাওয়ার উপক্রম হলে পলাশ তার বাবাকে ডেকে বললো, \"বিয়ে করতে এসেছি, বউ নিয়েই বাড়ি যাব। দেনা-পাওনার ধার আমি ধারি না।\"\nপ্রশ্ন: উদ্দীপকের পলাশের সাথে 'অপরিচিতা' গল্পের কোন চরিত্রের বৈপরীত্য রয়েছে?",
     "options": [
@@ -2059,7 +2059,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-109",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক (দি. বো. ২৩): যৌতুকের বিষয়টি মীমাংসা না হওয়ায় বিয়ে ভেঙে যাওয়ার উপক্রম হলে পলাশ তার বাবাকে ডেকে বললো, \"বিয়ে করতে এসেছি, বউ নিয়েই বাড়ি যাব। দেনা-পাওনার ধার আমি ধারি না।\"\nপ্রশ্ন: উদ্দীপকে বর্ণিত কোন কোন বিষয় 'অপরিচিতা' গল্পে অনুপস্থিত? i. প্রতিবাদ ii. ব্যক্তিত্ব iii. অবাধ্যতা নিচের কোনটি সঠিক?",
     "options": [
@@ -2078,7 +2078,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-110",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক (সি. বো. ২২): শাকিল সাহেব শিক্ষিত মানুষ। তার আত্মসম্মানবোধ প্রখর। মেয়ে শিরিনের বিয়েতে নিজের অনিচ্ছা সত্ত্বেও সাধ্যানুসারে বরপক্ষের যৌতুকের দাবি পূরণ করতে রাজি হন। কিন্তু উচ্চশিক্ষিত শিরিন যৌতুকে অসম্মতি জানিয়ে এ বিয়ে প্রত্যাখ্যান করে।\nপ্রশ্ন: উদ্দীপকের শাকিল সাহেব ‘অপরিচিতা' গল্পের কার সাথে তুলনীয়?",
     "options": [
@@ -2097,7 +2097,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-111",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক (সি. বো. ২২): শাকিল সাহেব শিক্ষিত মানুষ। তার আত্মসম্মানবোধ প্রখর। মেয়ে শিরিনের বিয়েতে নিজের অনিচ্ছা সত্ত্বেও সাধ্যানুসারে বরপক্ষের যৌতুকের দাবি পূরণ করতে রাজি হন। কিন্তু উচ্চশিক্ষিত শিরিন যৌতুকে অসম্মতি জানিয়ে এ বিয়ে প্রত্যাখ্যান করে।\nপ্রশ্ন: শিরিনের সাথে কল্যাণীর মিল কোথায়? i. উভয়ই শিক্ষিত ii. ব্যক্তিত্বসম্পন্ন iii. বাবার আজ্ঞাবাহী নিচের কোনটি সঠিক?",
     "options": [
@@ -2116,7 +2116,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-112",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক (ব. বো. ১৯): শাওনের বিয়ে চূড়ান্ত হয় অন্যার সাথে। যৌতুকের দাবি পূরণ না হওয়ায় মোতালেব সাহেব ছেলের বিয়ে ভেঙে দিতে চান। বাবার অন্যায় আবদার শাওন মানতে নারাজ। সে যুক্তি দিয়ে বাবাকে বুঝিয়ে যৌতুক না নিয়েই অন্যাকে বিয়ে করে।\nপ্রশ্ন: মোতালেব সাহেব 'অপরিচিতা' গল্পের কোন চরিত্রের ইঙ্গিতবহ?",
     "options": [
@@ -2135,7 +2135,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-113",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক (ব. বো. ১৯): শাওনের বিয়ে চূড়ান্ত হয় অন্যার সাথে। যৌতুকের দাবি পূরণ না হওয়ায় মোতালেব সাহেব ছেলের বিয়ে ভেঙে দিতে চান। বাবার অন্যায় আবদার শাওন মানতে নারাজ। সে যুক্তি দিয়ে বাবাকে বুঝিয়ে যৌতুক না নিয়েই অন্যাকে বিয়ে করে।\nপ্রশ্ন: শাওনের কোন কোন বৈশিষ্ট্য অনুপমের মধ্যে থাকলে অনুপমের বিয়েটা টিকে যেত? i. সাহসিকতা ii. ব্যক্তিত্ব iii. গভীর ভালোবাসা নিচের কোনটি সঠিক?",
     "options": [
@@ -2154,7 +2154,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-114",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক (ঢা. বো. ১৭): বাবার মোটা টাকার যৌতুকের দাবির কারণে সবুজের বিয়ে ভেঙ্গে যেতে বসল। পিতার অনুগত সন্তান হওয়া সত্ত্বেও সবুজ শেষ পর্যন্ত বিনা যৌতুকে রথীকে বিয়ে করে আনল।\nপ্রশ্ন: উদ্দীপকের সবুজের বাবার আচরণ 'অপরিচিতা' গল্পের কোন চরিত্রকে স্মরণ করায়?",
     "options": [
@@ -2173,7 +2173,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-115",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক (ঢা. বো. ১৭): বাবার মোটা টাকার যৌতুকের দাবির কারণে সবুজের বিয়ে ভেঙ্গে যেতে বসল। পিতার অনুগত সন্তান হওয়া সত্ত্বেও সবুজ শেষ পর্যন্ত বিনা যৌতুকে রথীকে বিয়ে করে আনল।\nপ্রশ্ন: উদ্দীপকের সবুজের কোন বৈশিষ্ট্য 'অপরিচিতা' গল্পের অনুপমের চরিত্রে থাকলে বিয়ে ভাঙত না?",
     "options": [
@@ -2192,7 +2192,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-116",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক (কু. বো. ১৭): একদল শ্রমজীবী নারী-পুরুষ লঞ্চে করে গ্রামে যাচ্ছিল ঈদের ছুটিতে। বিত্তবান মোহিত সাহেব স্ত্রী-সন্তান এবং আত্মীয়-পরিজন নিয়ে লঞ্চে উঠলে লঞ্চকর্মীরা শ্রমজীবীদের সিটগুলো ছেড়ে দিতে বলে। অনেকেই ছেড়ে দিলেও প্রতিবাদ জানিয়ে নিজের সিটে দৃঢ়ভাবে বসে থাকে গৃহকর্মী হালিমা।\nপ্রশ্ন: উদ্দীপকের হালিমা 'অপরিচিতা' গল্পের কাকে প্রতিনিধিত্ব করে?",
     "options": [
@@ -2211,7 +2211,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-117",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক (কু. বো. ১৭): একদল শ্রমজীবী নারী-পুরুষ লঞ্চে করে গ্রামে যাচ্ছিল ঈদের ছুটিতে। বিত্তবান মোহিত সাহেব স্ত্রী-সন্তান এবং আত্মীয়-পরিজন নিয়ে লঞ্চে উঠলে লঞ্চকর্মীরা শ্রমজীবীদের সিটগুলো ছেড়ে দিতে বলে। অনেকেই ছেড়ে দিলেও প্রতিবাদ জানিয়ে নিজের সিটে দৃঢ়ভাবে বসে থাকে গৃহকর্মী হালিমা।\nপ্রশ্ন: উদ্দীপকে উঠে আসা 'অপরিচিতা' গল্পের প্রসঙ্গ হলো— i. প্রতিবাদ ii. শ্রেণিবৈষম্য iii. ধর্মীয় উৎসব যাত্রা নিচের কোনটি সঠিক?",
     "options": [
@@ -2230,7 +2230,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-118",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক (দি. বো. ১৭): রামসুন্দর বাবু বনেদি ঘর পেয়ে মেয়ে বিয়ে দিতে উদ্যত হয়। এক্ষেত্রে সে বরপক্ষ থেকে দাবিকৃত দেনা-পাওনা চুকিয়ে দিয়ে মহা সাড়ম্বরে মেয়ের বিয়ে সম্পন্ন করে।\nপ্রশ্ন: উদ্দীপকের রামসুন্দর বাবুর সাথে 'অপরিচিতা' গল্পের কোন চরিত্রের বৈসাদৃশ্য রয়েছে?",
     "options": [
@@ -2249,7 +2249,7 @@ export const banglaOporichitaMCQs: QuestionBankItem[] = [
     "id": "ban1-oporichita-119",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban-1-1",
+    "chapterId": "ban-1-2",
     "type": "MCQ",
     "questionText": "উদ্দীপক (দি. বো. ১৭): রামসুন্দর বাবু বনেদি ঘর পেয়ে মেয়ে বিয়ে দিতে উদ্যত হয়। এক্ষেত্রে সে বরপক্ষ থেকে দাবিকৃত দেনা-পাওনা চুকিয়ে দিয়ে মহা সাড়ম্বরে মেয়ের বিয়ে সম্পন্ন করে।\nপ্রশ্ন: উদ্দীপকে ও 'অপরিচিতা' গল্পে ফুটে উঠেছে— i. কুসংস্কার ii. যৌতুকপ্রথা iii. প্রতিবাদী চেতনা নিচের কোনটি সঠিক?",
     "options": [
