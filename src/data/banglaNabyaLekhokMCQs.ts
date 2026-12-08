@@ -7,7 +7,7 @@ export const banglaNabyaLekhokMCQs: QuestionBankItem[] = [
     "id": "ban1-nabya-1",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban1-prose-1",
+    "chapterId": "ban-1-1",
     "type": "MCQ",
     "questionText": "লেখকের 'লোকরঞ্জন-প্রবৃত্তি' প্রবল হয়ে ওঠে কী কারণে?",
     "options": [
@@ -26,7 +26,7 @@ export const banglaNabyaLekhokMCQs: QuestionBankItem[] = [
     "id": "ban1-nabya-2",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban1-prose-1",
+    "chapterId": "ban-1-1",
     "type": "MCQ",
     "questionText": "বঙ্কিমচন্দ্র চট্টোপাধ্যায় 'লেখা' বিলম্বে ছাপাতে বলেছেন কেন?",
     "options": [
@@ -45,7 +45,7 @@ export const banglaNabyaLekhokMCQs: QuestionBankItem[] = [
     "id": "ban1-nabya-3",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban1-prose-1",
+    "chapterId": "ban-1-1",
     "type": "MCQ",
     "questionText": "বঙ্কিমচন্দ্র চট্টোপাধ্যায় কত খ্রিস্টাব্দে জন্মগ্রহণ করেন?",
     "options": [
@@ -64,7 +64,7 @@ export const banglaNabyaLekhokMCQs: QuestionBankItem[] = [
     "id": "ban1-nabya-4",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban1-prose-1",
+    "chapterId": "ban-1-1",
     "type": "MCQ",
     "questionText": "বঙ্কিমচন্দ্র চট্টোপাধ্যায় কত তারিখে জন্মগ্রহণ করেন?",
     "options": [
@@ -83,7 +83,7 @@ export const banglaNabyaLekhokMCQs: QuestionBankItem[] = [
     "id": "ban1-nabya-5",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban1-prose-1",
+    "chapterId": "ban-1-1",
     "type": "MCQ",
     "questionText": "বঙ্কিমচন্দ্র চট্টোপাধ্যায় কোথায় জন্মগ্রহণ করেন?",
     "options": [
@@ -102,7 +102,7 @@ export const banglaNabyaLekhokMCQs: QuestionBankItem[] = [
     "id": "ban1-nabya-6",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban1-prose-1",
+    "chapterId": "ban-1-1",
     "type": "MCQ",
     "questionText": "বাংলা ভাষায় প্রথম শিল্পসম্মত উপন্যাস রচনার কৃতিত্ব কার?",
     "options": [
@@ -121,7 +121,7 @@ export const banglaNabyaLekhokMCQs: QuestionBankItem[] = [
     "id": "ban1-nabya-7",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban1-prose-1",
+    "chapterId": "ban-1-1",
     "type": "MCQ",
     "questionText": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়ের পিতার নাম কী?",
     "options": [
@@ -140,7 +140,7 @@ export const banglaNabyaLekhokMCQs: QuestionBankItem[] = [
     "id": "ban1-nabya-8",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban1-prose-1",
+    "chapterId": "ban-1-1",
     "type": "MCQ",
     "questionText": "বঙ্কিমচন্দ্র চট্টোপাধ্যায় কোন বিশ্ববিদ্যালয়ের অধীনে বিএ পরীক্ষায় উত্তীর্ণ হন?",
     "options": [
@@ -159,7 +159,7 @@ export const banglaNabyaLekhokMCQs: QuestionBankItem[] = [
     "id": "ban1-nabya-9",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban1-prose-1",
+    "chapterId": "ban-1-1",
     "type": "MCQ",
     "questionText": "বঙ্কিমচন্দ্র চট্টোপাধ্যায় পেশায় কী ছিলেন?",
     "options": [
@@ -178,7 +178,7 @@ export const banglaNabyaLekhokMCQs: QuestionBankItem[] = [
     "id": "ban1-nabya-10",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban1-prose-1",
+    "chapterId": "ban-1-1",
     "type": "MCQ",
     "questionText": "বঙ্কিমচন্দ্র চট্টোপাধ্যায় ম্যাজিস্ট্রেট হিসেবে যোগদান করে কাদের অত্যাচার দমন করেন?",
     "options": [
@@ -197,7 +197,7 @@ export const banglaNabyaLekhokMCQs: QuestionBankItem[] = [
     "id": "ban1-nabya-11",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban1-prose-1",
+    "chapterId": "ban-1-1",
     "type": "MCQ",
     "questionText": "বঙ্কিমচন্দ্র চট্টোপাধ্যায় কোন পত্রিকার সম্পাদক ছিলেন?",
     "options": [
@@ -216,7 +216,7 @@ export const banglaNabyaLekhokMCQs: QuestionBankItem[] = [
     "id": "ban1-nabya-12",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban1-prose-1",
+    "chapterId": "ban-1-1",
     "type": "MCQ",
     "questionText": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়ের সাহিত্যজীবন শুরু হয় কত খ্রিস্টাব্দে?",
     "options": [
@@ -235,7 +235,7 @@ export const banglaNabyaLekhokMCQs: QuestionBankItem[] = [
     "id": "ban1-nabya-13",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban1-prose-1",
+    "chapterId": "ban-1-1",
     "type": "MCQ",
     "questionText": "'বঙ্গদর্শন' পত্রিকাটি প্রথম প্রকাশিত হয় কত খ্রিস্টাব্দে?",
     "options": [
@@ -254,7 +254,7 @@ export const banglaNabyaLekhokMCQs: QuestionBankItem[] = [
     "id": "ban1-nabya-14",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban1-prose-1",
+    "chapterId": "ban-1-1",
     "type": "MCQ",
     "questionText": "কত খ্রিস্টাব্দে 'সংবাদ প্রভাকর' পত্রিকায় বঙ্কিমচন্দ্র চট্টোপাধ্যায়ের প্রথম কবিতা প্রকাশিত হয়?",
     "options": [
@@ -273,7 +273,7 @@ export const banglaNabyaLekhokMCQs: QuestionBankItem[] = [
     "id": "ban1-nabya-15",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban1-prose-1",
+    "chapterId": "ban-1-1",
     "type": "MCQ",
     "questionText": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়ের গ্রন্থসংখ্যা কয়টি?",
     "options": [
@@ -292,7 +292,7 @@ export const banglaNabyaLekhokMCQs: QuestionBankItem[] = [
     "id": "ban1-nabya-16",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban1-prose-1",
+    "chapterId": "ban-1-1",
     "type": "MCQ",
     "questionText": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়ের প্রথম উপন্যাসের নাম কী?",
     "options": [
@@ -311,7 +311,7 @@ export const banglaNabyaLekhokMCQs: QuestionBankItem[] = [
     "id": "ban1-nabya-17",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban1-prose-1",
+    "chapterId": "ban-1-1",
     "type": "MCQ",
     "questionText": "নিচের কোনটি বঙ্কিমচন্দ্র চট্টোপাধ্যায়ের উপন্যাস নয়?",
     "options": [
@@ -330,7 +330,7 @@ export const banglaNabyaLekhokMCQs: QuestionBankItem[] = [
     "id": "ban1-nabya-18",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban1-prose-1",
+    "chapterId": "ban-1-1",
     "type": "MCQ",
     "questionText": "নিচের কোনটি বঙ্কিমচন্দ্র চট্টোপাধ্যায়ের উপন্যাস?",
     "options": [
@@ -349,7 +349,7 @@ export const banglaNabyaLekhokMCQs: QuestionBankItem[] = [
     "id": "ban1-nabya-19",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban1-prose-1",
+    "chapterId": "ban-1-1",
     "type": "MCQ",
     "questionText": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়ের ইংরেজি ভাষায় লেখা উপন্যাসের নাম কী?",
     "options": [
@@ -368,7 +368,7 @@ export const banglaNabyaLekhokMCQs: QuestionBankItem[] = [
     "id": "ban1-nabya-20",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban1-prose-1",
+    "chapterId": "ban-1-1",
     "type": "MCQ",
     "questionText": "নিচের কোনটি বঙ্কিমচন্দ্র চট্টোপাধ্যায়ের গদ্যগ্রন্থ?",
     "options": [
@@ -387,7 +387,7 @@ export const banglaNabyaLekhokMCQs: QuestionBankItem[] = [
     "id": "ban1-nabya-21",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban1-prose-1",
+    "chapterId": "ban-1-1",
     "type": "MCQ",
     "questionText": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়কে কোন উপাধিতে ভূষিত করা হয়?",
     "options": [
@@ -406,7 +406,7 @@ export const banglaNabyaLekhokMCQs: QuestionBankItem[] = [
     "id": "ban1-nabya-22",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban1-prose-1",
+    "chapterId": "ban-1-1",
     "type": "MCQ",
     "questionText": "বঙ্কিমচন্দ্র চট্টোপাধ্যায় কত খ্রিস্টাব্দে মৃত্যুবরণ করেন?",
     "options": [
@@ -425,7 +425,7 @@ export const banglaNabyaLekhokMCQs: QuestionBankItem[] = [
     "id": "ban1-nabya-23",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban1-prose-1",
+    "chapterId": "ban-1-1",
     "type": "MCQ",
     "questionText": "বঙ্কিমচন্দ্র চট্টোপাধ্যায় কত তারিখে মৃত্যুবরণ করেন?",
     "options": [
@@ -444,7 +444,7 @@ export const banglaNabyaLekhokMCQs: QuestionBankItem[] = [
     "id": "ban1-nabya-24",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban1-prose-1",
+    "chapterId": "ban-1-1",
     "type": "MCQ",
     "questionText": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়ের ক্ষেত্রে সত্য হলো— i. বিএ পরীক্ষায় উত্তীর্ণ হন ii. সাংবাদিক ছিলেন iii. ৮ এপ্রিল মৃত্যুবরণ করেন। নিচের কোনটি সঠিক?",
     "options": [
@@ -463,7 +463,7 @@ export const banglaNabyaLekhokMCQs: QuestionBankItem[] = [
     "id": "ban1-nabya-25",
     "subjectId": "ban",
     "paperNumber": 1,
-    "chapterId": "ban1-prose-1",
+    "chapterId": "ban-1-1",
     "type": "MCQ",
     "questionText": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়— i. বাংলা সাহিত্যের প্রথম সার্থক ঔপন্যাসিক ii. সাহিত্যসম্রাট উপাধিতে ভূষিত হন iii. কাঁঠালপাড়ায় জন্মগ্রহণ করেন। নিচের কোনটি সঠিক?",
     "options": [
