@@ -18,8 +18,56 @@ export const kmDefaultSubjects: Subject[] = [
         englishTitle: 'Bangla 1st Paper',
         chapters: [
           {
-            id: 'ban-1-1',
+            id: 'ban1-prose-1',
             chapterNumber: 1,
+            title: 'বাঙ্গালার নব্য লেখকদিগের প্রতি নিবেদন — বঙ্কিমচন্দ্র চট্টোপাধ্যায়',
+            englishTitle: 'Banglar Nobyo Lekhokder Proti Nibedon',
+            difficulty: 'Medium',
+            importance: 'Most Important (3-Star)',
+            totalTopics: 3,
+            status: 'not_started',
+            cqSolvedCount: 0,
+            mcqSolvedCount: 0,
+            masteryPercentage: 0,
+            overview: 'সাহিত্য রচনার উদ্দেশ্য, লেখকের নৈতিক দায়িত্ব, সত্যনিষ্ঠা ও ভাষার সারল্য সম্পর্কে বঙ্কিমচন্দ্রের নির্দেশনামূলক প্রবন্ধ।',
+            learningObjectives: [
+              'সাহিত্য রচনায় যশ ও অর্থের মোহ পরিহারের কারণ ব্যাখ্যা',
+              'সত্য, নৈতিকতা ও মানবকল্যাণকে সাহিত্যের আদর্শ হিসেবে চিহ্নিত করা',
+              'লেখার সারল্য ও অপ্রয়োজনীয় অলংকার বর্জনের গুরুত্ব অনুধাবন'
+            ],
+            topics: [
+              {
+                id: 'ban1-prose-1-t1',
+                title: 'লেখকের উদ্দেশ্য ও সাহিত্যাদর্শ',
+                priorityCategory: 'High Priority',
+                importanceReason: 'প্রবন্ধের মূল বক্তব্য ও লেখার উদ্দেশ্য থেকে পরীক্ষায় প্রশ্ন হতে পারে।',
+                estimatedMinutes: 35,
+                status: 'not_started',
+                isConfirmedCompleted: false
+              },
+              {
+                id: 'ban1-prose-1-t2',
+                title: 'সত্যনিষ্ঠা, নৈতিকতা ও মানবকল্যাণ',
+                priorityCategory: 'Essential Concept',
+                importanceReason: 'বঙ্কিমচন্দ্রের সাহিত্যভাবনা ও নৈতিক নির্দেশনার কেন্দ্রীয় বিষয়।',
+                estimatedMinutes: 35,
+                status: 'not_started',
+                isConfirmedCompleted: false
+              },
+              {
+                id: 'ban1-prose-1-t3',
+                title: 'ভাষার সারল্য ও অলংকার বর্জন',
+                priorityCategory: 'Important',
+                importanceReason: 'লেখার গুণ, ভাষার স্বচ্ছতা ও অপ্রয়োজনীয় অংশ বর্জনের উপদেশ গুরুত্বপূর্ণ।',
+                estimatedMinutes: 30,
+                status: 'not_started',
+                isConfirmedCompleted: false
+              }
+            ]
+          },
+          {
+            id: 'ban-1-1',
+            chapterNumber: 2,
             title: 'অপরিচিতা — রবীন্দ্রনাথ ঠাকুর',
             englishTitle: 'Oporichita',
             difficulty: 'Medium',
@@ -90,7 +138,7 @@ export const kmDefaultSubjects: Subject[] = [
           },
           {
             id: 'ban-1-2',
-            chapterNumber: 2,
+            chapterNumber: 3,
             title: 'বিলাসী — শরৎচন্দ্র চট্টোপাধ্যায়',
             englishTitle: 'Bilashi',
             difficulty: 'Medium',
@@ -138,7 +186,7 @@ export const kmDefaultSubjects: Subject[] = [
           },
           {
             id: 'ban-1-3',
-            chapterNumber: 3,
+            chapterNumber: 4,
             title: 'বিদ্রোহী — কাজী নজরুল ইসলাম',
             englishTitle: 'Bidrohi',
             difficulty: 'Hard',
